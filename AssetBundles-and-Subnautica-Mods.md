@@ -46,7 +46,7 @@ public class CreateAssetBundles
 ```
 
 ### Loading the AssetBundle
-The following is an example of how to load an AssetBundle and extract a GameObject and a Sprite from it. In this example, the AssetBundle is placed in a folder called "assets" which is placed inside my mod folder in the QMods folder. In other words, we have the folder structure
+The following is an example of how to load an AssetBundle and extract a GameObject and a Sprite from it. In this example, the AssetBundle is placed in a folder called "assets" which is placed inside the mod folder in the QMods folder. In other words, we have the folder structure
 ```
 Subnautica/QMods/MY_MOD_NAME/assets/MY_ASSET_BUNDLE
 ```

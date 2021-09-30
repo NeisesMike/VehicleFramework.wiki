@@ -46,9 +46,11 @@ Subnautica/QMods/MY_MOD_NAME/assets/MY_ASSET_BUNDLE
 ```
 Notice we must create the AssetBundle with our sprite in a SpriteAtlas, but we later cast it into an Atlas.Sprite. To build the AssetBundle requires the sprite to be in a SpriteAtlas, but Atlas.Sprite is the type required by the PingInstance class, so we must abide by that.
 ```cs
-// load the asset bundle
+// We will extract our assets to these two variables.
 GameObject myAsset;
 Atlas.Sprite mySprite;
+
+// We can establish the filepath to our AssetBundle in this way.
 string modPath = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
 var myLoadedAssetBundle = AssetBundle.LoadFromFile(Path.Combine(modPath, "assets/MY_ASSETBUNDLE_NAME"));
 if (myLoadedAssetBundle == null)
@@ -57,6 +59,8 @@ if (myLoadedAssetBundle == null)
 	return;
 }
 
+// We must iterate over all the assets in our AssetBundle,
+// wherein we match them to our target variables by their prefab names.
 System.Object[] arr = myLoadedAssetBundle.LoadAllAssets();
 foreach (System.Object obj in arr)
 {

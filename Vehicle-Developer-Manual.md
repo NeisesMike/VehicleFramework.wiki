@@ -8,11 +8,12 @@ If you'd rather watch a video than read this text: link_to_video
 At the top level, what we want is to implement the abstract `ModVehicle` class. Then we must create a trivial patch which registers our new vehicle with the VehicleFramework. The VehicleFramework takes care of a great many things for us. In fact, we are not required to write any logic at all for the operation of the vehicle in-game. We must only provide the vehicle model and a list of certain associated GameObjects and configuration values. In other words, if you have a vehicle model, then you're almost completely finished. What follows is a description of the members of the abstract ModVehicle class and a guide for how to associate these members to your model.
 
 ## The Abstract ModVehicle class
-###GameObject VehicleModel
+bump
+### GameObject VehicleModel
 test
-###GameObject StorageRootObject
+### GameObject StorageRootObject
 test
-###GameObject ModulesRootObject
+### GameObject ModulesRootObject
 test
 ###List<VehiclePilotSeat> PilotSeats
 ###List<VehicleHatchStruct> Hatches

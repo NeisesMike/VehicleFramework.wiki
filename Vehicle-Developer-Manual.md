@@ -5,7 +5,21 @@ If you'd rather watch a video than read this text: link_to_video
 
 
 ## The Big Idea
-At the top level, what we want is to implement the abstract `ModVehicle` class. Then we must create a trivial patch which registers our new vehicle with the VehicleFramework. The VehicleFramework takes care of a great many things for us. In fact, we are not required to write any logic at all for the operation of the vehicle in-game. We must only provide the vehicle model and a list of certain associated GameObjects and configuration values. In other words, if you have a vehicle model, then you're almost completely finished. What follows is a description of the members of the abstract ModVehicle class and a guide for how to associate these members to your model.
+At the top level, what we want is to implement the abstract `ModVehicle` class. Then we must create a trivial patch which registers our new vehicle with the VehicleFramework. The VehicleFramework takes care of a great many things for us. In fact, we are not required to write any logic at all for the operation of the vehicle in-game. We must only provide the vehicle model and a list of certain associated GameObjects and configuration values. In other words, if you have a vehicle model, then you're almost completely finished. What follows is a description of the members of the abstract `ModVehicle` class and a guide for how to associate these members to your model.
+
+## The High Level Procedure
+1. Prepare the vehicle model. You can use a free tool like Blender for this.
+2. Prepare other optional visual assets. See Visual Assets for more information.
+3. Wrap all these things up in an assetbundle. See the [guide](link).
+4. Implement the abstract `ModVehicle` class. See its own section below. See the [Atrama](link) for an example.
+5. Write a patch which registers your vehicle `VehicleBuilder.RegisterVehicle(ref atrama, (PingType)121, pingSprite, 6, 2);`
+
+If everything is okay, your vehicle will be added to the game and will become available as soon as you have a Mobile Vehicle Bay.
+
+## Visual Assets
+1. The ping sprite is an X by Y png which will be used as an icon to indicate the vehicle's location on both the Player HUD and the Map mod (if it's being used).
+2. The constructor sprite will be used in the vehicle's entry in the Mobile Vehicle Bay.
+3. ???
 
 ## The Abstract ModVehicle class
 

@@ -11,8 +11,9 @@ At the top level, what we want is to implement the abstract `ModVehicle` class. 
 1. Prepare the vehicle model. You can use a free tool like Blender for this.
 2. Prepare other optional visual assets. See [Visual Assets](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Vehicle-Developer-Manual#visual-assets) for more information.
 3. Wrap all these things up in an AssetBundle. See [the guide](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/AssetBundles-and-Subnautica-Mods) to learn how to use AssetBundles in modding.
-4. Implement the abstract `ModVehicle` class. See its own section below. See [the Atrama](https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/10f4deeb684be10658a5b0621b7272187804cd3e/Atrama/Atrama/Atrama.cs#L16) for an example.
-5. Write a patch which registers your vehicle. See [how the Atrama does it](https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/10f4deeb684be10658a5b0621b7272187804cd3e/Atrama/Atrama/Atrama.cs#L55).
+4. Add VehicleFramework.dll as a reference in your Visual Studio project (or the Rider equivalent if you use that).
+5. Implement the abstract `ModVehicle` class. See its own section below. See [the Atrama](https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/10f4deeb684be10658a5b0621b7272187804cd3e/Atrama/Atrama/Atrama.cs#L16) for an example.
+6. Write a patch which registers your vehicle. See [how the Atrama does it](https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/10f4deeb684be10658a5b0621b7272187804cd3e/Atrama/Atrama/Atrama.cs#L55).
 
 If everything is okay, your vehicle will be added to the game and will become available as soon as you have a Mobile Vehicle Bay.
 

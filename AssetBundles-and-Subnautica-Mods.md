@@ -1,5 +1,8 @@
 # Let's add assets to Subnautica
-blah dee blah
+This document should cover all AssetBundle-related topics in modding Subnautica. The following are knowledge prerequisites:
+* You know how to create a prefab in Unity.
+* You know how to write a mod for Subnautica.
+* You know your way around the basic elements of the Unity Editor interface.
 
 ## The High Level Procedure
 0. Ensure you have an appropriate version of Unity.

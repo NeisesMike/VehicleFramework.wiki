@@ -9,8 +9,11 @@ At the top level, what we want is to implement the abstract `ModVehicle` class. 
 
 ## The Abstract ModVehicle class
 ###GameObject VehicleModel
+test
 ###GameObject StorageRootObject
+test
 ###GameObject ModulesRootObject
+test
 ###List<VehiclePilotSeat> PilotSeats
 ###List<VehicleHatchStruct> Hatches
 ###List<VehicleStorage> InnateStorages

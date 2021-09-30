@@ -7,7 +7,7 @@ This document should cover all AssetBundle-related topics in modding Subnautica.
 ## The High Level Procedure
 0. Ensure you have an appropriate version of Unity.
 1. Prepare your GameObject.
-2. Convert your GameObject into a prefab.
+2. Convert your GameObject to a prefab.
 3. Add that prefab to an AssetBundle in the Inspector Window.
 4. Build all AssetBundles.
 5. Move the AssetBundle file into your mod folder.

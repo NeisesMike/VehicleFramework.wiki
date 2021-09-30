@@ -1,8 +1,6 @@
 There are several prerequisites to adding vehicles to your game.
-* Install QModManager (link)
-* Install SMLHelper (link)
+* Install QModManager (https://www.nexusmods.com/subnautica/mods/201)
+* Install SMLHelper (https://www.nexusmods.com/subnautica/mods/113)
 * Install VehicleFramework (link)
 * Install any vehicles of your choice:
-* * list
-* * of
-* * vehicle mod links
+* * [The Atrama Construction Vehicle]()

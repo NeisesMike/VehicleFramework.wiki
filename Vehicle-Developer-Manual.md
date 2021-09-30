@@ -1,7 +1,7 @@
 ## Introduction
 If you are here, then you want to add your own custom vehicle to the game. I will guide you through the process; it's quite easy.
 
-If you'd rather watch a video than read this text, then [check this out]().
+If you'd rather watch a video series than read this text, then [check this out]().
 
 
 ## The Big Idea

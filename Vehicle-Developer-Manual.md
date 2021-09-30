@@ -19,21 +19,58 @@ This is an empty GameObject under which your upgrades are stored. I think I can 
 ### List<VehiclePilotSeat> PilotSeats
 This is the seat at which you'll sit down to pilot the vehicle. It will be given a HandTarget, so that you may click on it as normal in-game. Notice we're working with the VehiclePilotSeat type here, which is this:
 ```cs
-    public struct VehiclePilotSeat
-    {
-        public GameObject Seat;
-        public GameObject SitLocation;
-        public Transform LeftHandLocation;
-        public Transform RightHandLocation;
-        public Transform ExitLocation;
-    }
+public struct VehiclePilotSeat
+{
+    public GameObject Seat;
+    public GameObject SitLocation;
+    public Transform LeftHandLocation;
+    public Transform RightHandLocation;
+    public Transform ExitLocation;
+}
 ```
-test test
+`Seat` is the actual chair you'll click on to begin piloting. `SitLocation` is where the Player will snap. That is, the player will actually sit here. `LeftHandLocation` refers to the left hand handle of the steering wheel. `ExitLocation` is where the Player will be placed upon exiting pilot-mode.
 ### List<VehicleHatchStruct> Hatches
+```cs
+public struct VehicleHatchStruct
+{
+	public GameObject Hatch;
+	public Transform EntryLocation;
+	public Transform ExitLocation;
+	public Transform SurfaceExitLocation;
+}
+```
 ### List<VehicleStorage> InnateStorages
+```cs
+public struct VehicleStorage
+{
+	public GameObject Container;
+	public int Height;
+	public int Width;
+}
+```
 ### List<VehicleStorage> ModularStorages
+```cs
+public struct VehicleStorage
+{
+	public GameObject Container;
+	public int Height;
+	public int Width;
+}
+```
 ### List<VehicleUpgrades> Upgrades
+```cs
+public struct VehicleUpgrades
+{
+	public GameObject Interface;
+}
+```
 ### List<VehicleBattery> Batteries
+```cs
+public struct VehicleBattery
+{
+	public GameObject BatterySlot;
+}
+```
 ### List<GameObject> NavigationPortLights
 ### List<GameObject> NavigationStarboardLights
 ### List<GameObject> NavigationPositionLights
@@ -47,6 +84,32 @@ test test
 ### GameObject ControlPanel
 ### GameObject BoundingBox
 ### List<VehicleBattery> BackupBatteries
+```cs
+public struct VehicleBattery
+{
+	public GameObject BatterySlot;
+}
+```
 ### List<VehicleFloodLight> HeadLights
+```cs
+public struct VehicleFloodLight
+{
+	public GameObject Light;
+	public float Intensity;
+	public float Range;
+	public Color Color;
+	public float Angle;
+}
+```
 ### List<VehicleFloodLight> FloodLights
+```cs
+public struct VehicleFloodLight
+{
+	public GameObject Light;
+	public float Intensity;
+	public float Range;
+	public Color Color;
+	public float Angle;
+}
+```
 

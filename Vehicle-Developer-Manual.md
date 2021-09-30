@@ -17,7 +17,7 @@ At the top level, what we want is to implement the abstract `ModVehicle` class. 
 If everything is okay, your vehicle will be added to the game and will become available as soon as you have a Mobile Vehicle Bay.
 
 ## Visual Assets
-1. The ping sprite is an X by Y png which will be used as an icon to indicate the vehicle's location on both the Player HUD and the Map mod (if it's being used).
+1. The ping sprite is a 128x64 png which will be used as an icon to indicate the vehicle's location on both the Player HUD and the Map mod (if it's being used).
 2. The constructor sprite will be used in the vehicle's entry in the Mobile Vehicle Bay.
 3. ???
 

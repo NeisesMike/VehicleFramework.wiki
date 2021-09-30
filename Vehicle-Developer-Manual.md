@@ -172,7 +172,23 @@ public struct VehicleFloodLight
 	public float Angle;
 }
 ```
-`Light` is the object which will actually become the lamp. `Intensity` is the "power" of the lamp in terms of its brightness. An intensity in the range `[0,2.5f]` is appropriate. `Range` is the "power" of the lamp in terms of its casting distance. `Color` is as expected. `Angle` is how wide the cone of light being cast is. Here is the configuration for the main lights of the Seamoth, Exosuit, and Cyclops.
+`Light` is the object which will actually become the lamp. `Intensity` is the "power" of the lamp in terms of its brightness. An intensity in the range `[0,2.5f]` is appropriate. `Range` is the "power" of the lamp in terms of its casting distance. `Color` is as expected. `Angle` is how wide the cone of light being cast is. Here is the configuration for the main lights of the Seamoth, Prawn, and Cyclops.
+```cs
+seamoth.Intensity = 1.5f;
+seamoth.Range = 100;
+seamoth.Angle = 50;
+seamoth.Color = new Color(0.463f, 0.902f, 0.902f, 1.000f);
+
+prawn.Intensity = 0.75f;
+prawn.Range = 40;
+prawn.Angle = 99;
+prawn.Color = new Color(0.463f, 0.902f, 0.902f, 1.000f);
+
+cyclops.Intensity = 2f;
+cyclops.Range = 70;
+cyclops.Angle = 65;
+cyclops.Color = Color.white;
+```
 
 These lights will be the ones used for piloting. That is, when your driving this vehicle and you Right-Click, these lights will be toggled.
 

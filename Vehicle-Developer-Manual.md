@@ -8,11 +8,27 @@ If you'd rather watch a video than read this text: link_to_video
 At the top level, what we want is to implement the abstract `ModVehicle` class. Then we must create a trivial patch which registers our new vehicle with the VehicleFramework. The VehicleFramework takes care of a great many things for us. In fact, we are not required to write any logic at all for the operation of the vehicle in-game. We must only provide the vehicle model and a list of certain associated GameObjects and configuration values. In other words, if you have a vehicle model, then you're almost completely finished. What follows is a description of the members of the abstract ModVehicle class and a guide for how to associate these members to your model.
 
 ## The Abstract ModVehicle class
+### string vehicleDefaultName
+This is the only member here you are not required to implement, but I'm sure you'll want to give your vehicle a name.
 ### GameObject VehicleModel
-This is just a test to see what the text will look like on the page. In other words, the quick brown fox jumps over the lazy dog. That's a sentence which is known to press every key on the keyboard. This is useful if you are the type of person who likes to consider that they know a thing or two about keyboards, if you know what I mean. What I'm really trying to say is that 
+This is the root GameObject of your vehicle. All other GameObjects of your vehicle should be children under this GameObject. In other words, the transform.root of any GameObject in your vehicle should return this VehicleModel object.
 ### GameObject StorageRootObject
+This is an empty GameObject under which your items are stored. I think I can factor this out.
 ### GameObject ModulesRootObject
+This is an empty GameObject under which your upgrades are stored. I think I can factor this out.
 ### List<VehiclePilotSeat> PilotSeats
+This is the seat at which you'll sit down to pilot the vehicle. It will be given a HandTarget, so that you may click on it as normal in-game. Notice we're working with the VehiclePilotSeat type here, which is this:
+```cs
+    public struct VehiclePilotSeat
+    {
+        public GameObject Seat;
+        public GameObject SitLocation;
+        public Transform LeftHandLocation;
+        public Transform RightHandLocation;
+        public Transform ExitLocation;
+    }
+```
+test test
 ### List<VehicleHatchStruct> Hatches
 ### List<VehicleStorage> InnateStorages
 ### List<VehicleStorage> ModularStorages

@@ -1,6 +1,6 @@
 # Welcome to the Vehicle Framework wiki!
 
 How would you like to use this wiki?
-* as a user
-* as a vehicle developer
-* as a Vehicle Framework developer
+* [as a user](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/User-Manual-Home)
+* [as a vehicle developer](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Vehicle-Developer-Manual)
+* [as a Vehicle Framework developer](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Vehicle-Framework-Developer-manual)

@@ -172,7 +172,7 @@ public struct VehicleFloodLight
 	public float Angle;
 }
 ```
-`Light` is the object which will actually become the lamp. `Intensity` is the "power" of the lamp in terms of its brightness. An intensity in the range `[0,2.5f]` is appropriate. `Range` is the "power" of the lamp in terms of its casting distance. `Color` is as expected. `Angle` is how wide the cone of light being cast is. Here is the configuration for the main lights of the Seamoth, Prawn, and Cyclops.
+`Light` is the object which will actually become the lamp. `Intensity` is the "power" of the lamp in terms of its brightness. An intensity in the range `[0,2.5f]` is appropriate. `Range` is the "power" of the lamp in terms of its casting distance. `Color` is as expected. `Angle` is how wide the cone of light being cast is. Here is the configuration for several of the lights in Subnautica:
 ```cs
 seamoth.Intensity = 1.5f;
 seamoth.Range = 100;
@@ -188,6 +188,21 @@ cyclops.Intensity = 2f;
 cyclops.Range = 70;
 cyclops.Angle = 65;
 cyclops.Color = Color.white;
+
+seaglide.Intensity = 0.9f;
+seaglide.Range = 40;
+seaglide.Angle = 70;
+seaglide.Color = new Color(0.016, 1.000, 1.000, 1.000);
+
+flashlight.Intensity = 1f;
+flashlight.Range = 50;
+flashlight.Angle = 90;
+flashlight.Color = new Color(0.992, 0.992, 0.996, 1.000);
+
+floodlightBuildable.Intensity = 0.7f;
+floodlightBuildable.Range = 100;
+floodlightBuildable.Angle = 85;
+floodlightBuildable.Color = new Color(0.743, 0.925, 1.000, 1.000);
 ```
 
 These lights will be the ones used for piloting. That is, when your driving this vehicle and you Right-Click, these lights will be toggled.

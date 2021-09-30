@@ -12,7 +12,7 @@ At the top level, what we want is to implement the abstract `ModVehicle` class. 
 2. Prepare other optional visual assets. See Visual Assets for more information.
 3. Wrap all these things up in an assetbundle. See the [guide]().
 4. Implement the abstract `ModVehicle` class. See its own section below. See the [Atrama]() for an example.
-5. Write a patch which registers your vehicle `VehicleBuilder.RegisterVehicle(ref atrama, (PingType)121, pingSprite, 6, 2);`
+5. Write a patch which registers your vehicle. See [how the Atrama does it]().
 
 If everything is okay, your vehicle will be added to the game and will become available as soon as you have a Mobile Vehicle Bay.
 

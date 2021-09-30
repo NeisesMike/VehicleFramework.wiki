@@ -9,6 +9,7 @@ At the top level, what we want is to implement the abstract `ModVehicle` class. 
 
 ## The Abstract ModVehicle class
 ### GameObject VehicleModel
+This is just a test to see what the text will look like on the page. In other words, the quick brown fox jumps over the lazy dog. That's a sentence which is known to press every key on the keyboard. This is useful if you are the type of person who likes to consider that they know a thing or two about keyboards, if you know what I mean. What I'm really trying to say is that 
 ### GameObject StorageRootObject
 ### GameObject ModulesRootObject
 ### List<VehiclePilotSeat> PilotSeats

@@ -1,0 +1,69 @@
+# Let's add assets to Subnautica
+blah dee blah
+
+## The High Level Procedure
+0. Ensure you have an appropriate version of Unity.
+1. Prepare your GameObject.
+2. Convert your GameObject into a prefab.
+3. Add that prefab to an AssetBundle in the Inspector Window.
+4. Build all AssetBundles.
+5. Move the AssetBundle file into your mod folder.
+6. Load the AssetBundle and extract your GameObject.
+
+### Unity Versions
+You should prepare your AssetBundle in a Unity Editor which matches the version used to build Subnautica. You can find which version was used to build Subnautica in the qmodmanager_log-Subnautica.txt file in the Subnautica root directory. In the top few lines, you should find one that looks like this `Initialize engine version: 2019.2.17f1 (441)`. In this case, we should download Unity version 2019.2.17f1, or at least as close a version as we can find. For example, 2019.2.17 might suffice if we cannot find 2019.2.17f1.
+
+### Building AssetBundles
+The following is a file you should put in a directory called exactly "Editor" in the Assets folder of your Unity project. So you should have the folder structure "Assets/Editor/thisFile". This adds a button to the bottom of the Assets menu in the Unity editor. The button is called "Build AssetBundles," and it does exactly what it says. This might take several minutes to execute, but when you're done you should have a file given the same name you gave the AssetBundle in the Inspector earlier.
+```cs
+using UnityEditor;
+using System.IO;
+
+public class CreateAssetBundles
+{
+    [MenuItem("Assets/Build AssetBundles")]
+    static void BuildAllAssetBundles()
+    {
+        string assetBundleDirectory = "Assets/AssetBundles";
+        if (!Directory.Exists(assetBundleDirectory))
+        {
+            Directory.CreateDirectory(assetBundleDirectory);
+        }
+        BuildPipeline.BuildAssetBundles(assetBundleDirectory,
+                                        BuildAssetBundleOptions.None,
+                                        BuildTarget.StandaloneWindows);
+    }
+}
+```
+
+### Loading the AssetBundle
+The following is an example of how to load an AssetBundle and extract a GameObject and a Sprite from it. In this example, the AssetBundle is placed in a folder called "assets" which is placed inside my mod folder in the QMods folder. In other words, we have the folder structure
+```
+Subnautica/QMods/MY_MOD_NAME/assets/MY_ASSET_BUNDLE
+```
+Notice we must create the AssetBundle with our sprite in a SpriteAtlas, but we later cast it into an Atlas.Sprite. To build the AssetBundle requires the sprite to be in a SpriteAtlas, but Atlas.Sprite is the type required by the PingInstance class, so we must abide by that.
+```cs
+// load the asset bundle
+string modPath = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+var myLoadedAssetBundle = AssetBundle.LoadFromFile(Path.Combine(modPath, "assets/MY_ASSETBUNDLE_NAME"));
+if (myLoadedAssetBundle == null)
+{
+	Logger.Log("Failed to load AssetBundle!");
+	return;
+}
+
+System.Object[] arr = myLoadedAssetBundle.LoadAllAssets();
+foreach (System.Object obj in arr)
+{
+	if (obj.ToString().Contains("MY_SPRITE_ATLAS_NAME"))
+	{
+		SpriteAtlas thisAtlas = (SpriteAtlas)obj;
+		Sprite myRawSprite = thisAtlas.GetSprite("MY_SPRITE_NAME");
+		Atlas.Sprite mySprite = new Atlas.Sprite(mySprite);
+	}
+	else if (obj.ToString().Contains("MY_VEHICLE_NAME"))
+	{
+		GameObject myAsset= (GameObject)obj;
+	}
+}
+```

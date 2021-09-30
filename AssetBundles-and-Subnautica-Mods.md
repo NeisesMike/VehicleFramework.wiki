@@ -50,7 +50,7 @@ The following is an example of how to load an AssetBundle and extract a GameObje
 ```
 Subnautica/QMods/MY_MOD_NAME/assets/MY_ASSET_BUNDLE
 ```
-Notice we must create the AssetBundle with our sprite in a SpriteAtlas, but we later cast it into an Atlas.Sprite. To build the AssetBundle requires the sprite to be in a SpriteAtlas, but Atlas.Sprite is the type required by the PingInstance class, so we must abide by that.
+Notice we must create the AssetBundle with our sprite in a SpriteAtlas, but we later cast it into an Atlas.Sprite. To build the AssetBundle requires the sprite to be in a SpriteAtlas, but Atlas.Sprite is the type oft-required by Subnautica.
 ```cs
 // We will extract our assets to these two variables.
 GameObject myAsset;
@@ -76,7 +76,7 @@ foreach (System.Object obj in arr)
 		Sprite myRawSprite = thisAtlas.GetSprite("MY_SPRITE_NAME");
 		mySprite = new Atlas.Sprite(mySprite);
 	}
-	else if (obj.ToString().Contains("MY_VEHICLE_NAME"))
+	else if (obj.ToString().Contains("MY_GAMEOBJECT_NAME"))
 	{
 		myAsset = (GameObject)obj;
 	}

@@ -85,7 +85,7 @@ public struct VehicleStorage
 ```
 `Container` is the actual object you'll click on to access this container. `Height` and `Width` describe the dimensions of the container. That is, you'll be able to store Height*Width number of items in this container.
 
-"Modular" storage containers are those that are added via storage upgrades. These containers are added and removed programmatically as the upgrades are added and removed. Your vehicle should look good with or without these containers being visible.
+"Modular" storage containers are those that are added via storage upgrades. These containers are added and removed programmatically as the upgrades are added and removed. Your vehicle should look good with or without these containers being visible. You should add as many containers to the model as you allow upgrade modules to be added. That is, every Storage Upgrade Module added should actually add a storage container.
 
 ### List<VehicleUpgrades> Upgrades
 ```cs

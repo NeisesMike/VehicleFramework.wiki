@@ -5,7 +5,7 @@ There are several prerequisites to adding vehicles to your game.
 * Install any vehicles of your choice:
 * * [The Atrama Construction Vehicle]()
 
-## User Manual
+## User Manual (greater detail incoming)
 * build at Mobile Vehicle Bay (Constructor)
 * build upgrades at Modification Station, under the Seamoth Tab
 * backup battery...

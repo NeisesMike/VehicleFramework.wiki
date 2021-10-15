@@ -205,7 +205,7 @@ floodlightBuildable.Angle = 85;
 floodlightBuildable.Color = new Color(0.743, 0.925, 1.000, 1.000);
 ```
 
-These lights will be the ones used for piloting. That is, when your driving this vehicle and you Right-Click, these lights will be toggled.
+These lights will be the ones used for piloting. That is, when you're driving this vehicle and you Right-Click, these lights will be toggled.
 
 ### List<VehicleFloodLight> FloodLights
 ```cs

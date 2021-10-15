@@ -172,7 +172,7 @@ public struct VehicleFloodLight
 	public float Angle;
 }
 ```
-`Light` is the object which will actually become the lamp. `Intensity` is the "power" of the lamp in terms of its brightness. An intensity in the range `[0,2.5f]` is appropriate. `Range` is the "power" of the lamp in terms of its casting distance. `Color` is as expected. `Angle` is how wide the cone of light being cast is. Here is the configuration for several of the lights in Subnautica:
+`Light` is the object which will actually become the lamp. `Intensity` is the "power" of the lamp in terms of its brightness. An intensity in the range `[0,2.5f]` is appropriate. `Range` is the "power" of the lamp in terms of its casting distance. `Color` is as expected. `Angle` is how wide the cone of light being cast is. Here are the configurations for several of the lights in Subnautica:
 ```cs
 seamoth.Intensity = 1.5f;
 seamoth.Range = 100;

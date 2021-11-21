@@ -7,6 +7,5 @@ There are several prerequisites to adding vehicles to your game.
 
 ## User Manual (greater detail pending)
 * build at Mobile Vehicle Bay (Constructor)
-* build upgrades at Modification Station, under the Seamoth Tab
-* backup battery...
+* build upgrades at Modification Station
 * to do

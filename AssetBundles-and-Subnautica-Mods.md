@@ -23,6 +23,10 @@ Initialize engine version: 2019.2.17f1 (441)
 In this case, we should download Unity version 2019.2.17f1, or at least the closest version we can find. For example, 2019.2.17 might suffice if we cannot find 2019.2.17f1.
 
 ### Building AssetBundles
+By this point, you should already have a prefab designated to be part of an AssetBundle, like this:
+
+![](https://i.imgur.com/WnPrNQN.png)
+
 The following is a file you should put in a directory called exactly "Editor" in the Assets folder of your Unity project.
 
 ![](https://i.imgur.com/tUkAcH5.png)

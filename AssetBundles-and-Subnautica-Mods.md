@@ -58,6 +58,10 @@ public class CreateAssetBundles
 ```
 
 ### Loading the AssetBundle
+First we must ensure we've included as a reference the file: `UnityEngine.AssetBundleModule.dll`.
+
+![](https://i.imgur.com/iSW6wOk.png)
+
 The following is an example of how to load an AssetBundle and extract a GameObject and a Sprite from it. In this example, the AssetBundle is placed in a folder called "assets" which is placed inside the mod folder in the QMods folder. In other words, we have the folder structure
 ```
 Subnautica/QMods/MY_MOD_NAME/assets/MY_ASSET_BUNDLE

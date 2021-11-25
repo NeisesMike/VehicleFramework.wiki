@@ -27,7 +27,7 @@ By this point, you should already have a prefab designated to be part of an Asse
 
 ![](https://i.imgur.com/WnPrNQN.png)
 
-The following is a file you should put in a directory called exactly "Editor" in the Assets folder of your Unity project.
+At the end of this section is a file you should put in a directory called exactly "Editor" in the Assets folder of your Unity project. The name "Editor" is critical because it is a [special folder name](https://docs.unity3d.com/Manual/SpecialFolders.html) in Unity: 
 
 ![](https://i.imgur.com/tUkAcH5.png)
 

@@ -13,7 +13,7 @@ This document should cover all AssetBundle-related topics in modding Subnautica.
 5. Move the AssetBundle file into your mod folder.
 6. Load the AssetBundle and extract your GameObject.
 
-### Unity Versions
+## Unity Versions
 You should prepare your AssetBundle in a Unity Editor which matches the version used to build Subnautica. You can find which version was used to build Subnautica in the qmodmanager_log-Subnautica.txt file in the Subnautica root directory. In the top few lines, you should find a line that looks like this: 
 
 ```
@@ -22,7 +22,7 @@ Initialize engine version: 2019.2.17f1 (441)
 
 In this case, we should download Unity version 2019.2.17f1, or at least the closest version we can find. For example, 2019.2.17 might suffice if we cannot find 2019.2.17f1.
 
-### Building AssetBundles
+## Building AssetBundles
 By this point, you should already have a prefab designated to be part of an AssetBundle, like this:
 
 ![](https://i.imgur.com/WnPrNQN.png)
@@ -57,7 +57,7 @@ public class CreateAssetBundles
 }
 ```
 
-### Loading the AssetBundle
+## Loading the AssetBundle
 First we must ensure we've included as a reference the file: `UnityEngine.AssetBundleModule.dll`.
 
 ![](https://i.imgur.com/iSW6wOk.png)

@@ -30,6 +30,9 @@ This is the only member here you are not required to implement, but I'm sure you
 ### GameObject VehicleModel
 This is the root GameObject of your vehicle. All other GameObjects of your vehicle should be children under this GameObject. In other words, the transform.root of any GameObject in your vehicle should return this VehicleModel object.
 
+### GameObject CollisionModel
+This refers to the collection of every collider that makes up the "exterior shell" of your vehicle. This field is not used at this time.
+
 ### GameObject StorageRootObject
 This is an empty GameObject under which your items are stored. I think I can factor this out.
 
@@ -220,3 +223,8 @@ public struct VehicleFloodLight
 ```
 As above, but these lights must be toggled via the control panel. Their intended use is as lights used to illuminate the environment on a large scale. That is, these lights might not be useful for piloting, but they might be useful for exploration. Because the vehicle will automatically balance itself out when not being driven, these lights should probably point downward.
 
+### GameObject Fabricator
+This is an empty transform that contains the position and rotation for the fabricator that will be given to your vehicle. Once you pass your vehicle off to vehicle framework, it will delete this object and replace it with a standard fabricator.
+
+### GameObject ColorPicker
+This is an empty transform that contains the position and rotation for the color-picker that will be given to your vehicle. Once you pass your vehicle off to vehicle framework, it will delete this object and replace it with color-picker interface. This subject is worth its [own page.](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)

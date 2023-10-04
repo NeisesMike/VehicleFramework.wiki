@@ -208,7 +208,7 @@ floodlightBuildable.Angle = 85;
 floodlightBuildable.Color = new Color(0.743, 0.925, 1.000, 1.000);
 ```
 
-These lights will be the ones used for piloting. That is, when you're driving this vehicle and you Right-Click, these lights will be toggled.
+These lights will be the ones used for piloting. That is, when you're driving this vehicle and you Right-Click, these lights will be toggled. In addition, Vehicle Framework will automatically connect the headlights to the control panel for you.
 
 ### List<VehicleFloodLight> FloodLights
 ```cs
@@ -221,7 +221,7 @@ public struct VehicleFloodLight
 	public float Angle;
 }
 ```
-As above, but these lights must be toggled via the control panel. Their intended use is as lights used to illuminate the environment on a large scale. That is, these lights might not be useful for piloting, but they might be useful for exploration. Because the vehicle will automatically balance itself out when not being driven, these lights should probably point downward.
+As above, but these lights must be toggled via the control panel. Vehicle Framework will connect these lights to the control panel automatically. Their intended use is as lights used to illuminate the environment on a large scale. That is, these lights might not be useful for piloting, but they might be useful for exploration. Because the vehicle will automatically balance itself out when not being driven, these lights should probably point downward.
 
 ### GameObject Fabricator
 This is an empty transform that contains the position and rotation for the fabricator that will be given to your vehicle. Once you pass your vehicle off to vehicle framework, it will delete this object and replace it with a standard fabricator.

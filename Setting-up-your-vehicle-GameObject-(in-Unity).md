@@ -10,7 +10,7 @@ What I Assume You Already Have:
 - Basic understanding of GameObjects in Unity.
 
 ## Getting Started
-Vehicle Framework requires that certain parts of the vehicle are named in a certain way, and it also requires the presence of a few "administrative" game objects. This guide will help you configure your vehicle game object the right way. We'll start with the quickest parts and end on the most time-consuming part: collision modelling. Unless stated otherwise, every next section will be the exact name of a "top-level" object in your vehicle model's transform hierarchy.
+Vehicle Framework requires that certain parts of the vehicle are named in a certain way, and it also requires the presence of a few "administrative" game objects. This guide will help you configure your vehicle game object the right way. We'll start with the quickest parts and end on the most time-consuming part: collision modelling. Unless stated otherwise, every next section will be the exact name of a "top-level" object in your vehicle model's transform hierarchy. It is critical that "lights_parent" be named exactly that, but the other names aren't important. What's critical about all of these objects, however, is that you be able to reference them in your C# later, so make the names something memorable like perhaps these ones.
 
 ## ModulesRoot
 This is where your installed upgrade modules will live within your vehicle's transform hierarchy. The position and rotation don't matter.

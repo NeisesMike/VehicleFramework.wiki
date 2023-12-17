@@ -44,7 +44,7 @@ Within each of those, there are individual lights, so the hierarchy might look l
 
 The "VolumetricLight" object is necessary to create the visible light cone that you can see when you're outside the vehicle.
 
-The lights_parent, headlights, and headlight1 etc are all simple transforms. They have no special components (no lights either). The only important transforms are those of individual lights like headlight1 or floodlight1. These lights must be rotated so that Z-Positive points towards where the beam of light should point. The VolumetricLight child of each light should have position and rotation identical to its parent (so that the volumetric beam matches that actual beam).
+The lights_parent, headlights, and headlight1 etc are all simple transforms (empty gameobjects). They have no special components (no lights either). The only important transforms are those of individual lights like headlight1 or floodlight1. These lights must be rotated so that Z-Positive points towards where the beam of light should point. The VolumetricLight child of each light should have position and rotation identical to its parent (so that the volumetric beam matches that actual beam).
 
 ## Control-Panel-Location
 This is the position and rotation of the control panel that VehicleFramework will install into your vehicle model. You can include a control panel in your vehicle AssetBundle. If you don't, VehicleFramework will provide you with one. However, you must provide this "-Location" object that is a placeholder for the control panel.
@@ -110,11 +110,11 @@ Hatches have children that are important. Each child corresponds to a hatch goin
 
 * **OutsideHatch** corresponds to that hatch when accessed from the inside of the ship.  It has a collider so that the player can touch it.
 
-* **Entry** is a transform that designates to where the player will teleport when they use this hatch to enter the ship.
+* **Entry** is an empty gameobject that designates to where the player will teleport when they use this hatch to enter the ship.
 
-* **Exit** is a transform that designates to where the player will teleport when they use this hatch to exit the ship underwater.
+* **Exit** is an empty gameobject  that designates to where the player will teleport when they use this hatch to exit the ship underwater.
 
-* **SurfaceExit** is a transform that designates to where the player will teleport when they use this hatch to exit the ship at the ocean surface.
+* **SurfaceExit** is an empty gameobject  that designates to where the player will teleport when they use this hatch to exit the ship at the ocean surface.
 
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/hatch_example.png]]
 

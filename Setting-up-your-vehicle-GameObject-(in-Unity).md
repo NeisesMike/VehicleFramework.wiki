@@ -66,7 +66,7 @@ In the above image, I've added some cubes to the tether sources so that you can 
 ## WaterClipProxies
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/waterclipproxies.png]]
 
-This is an empty game object whose position and rotation don't matter. However, all of its descendants are considered to be a water clip proxy, so their positions, rotations, and scale are important. In this way, we'll cover the vehicle in cubes. The purpose of these cubes is to prevent the Subnautica "ocean surface" from clipping into the vehicle. This is important to maintain the illusion of the vehicle as an immersive experience.
+This is an empty game object whose position and rotation don't matter. However, all of its descendants are considered to be a water clip proxy, so their positions, rotations, and scale are important. These important objects must also have a "Mesh Filter - Cube." In this way, we'll cover the vehicle in cubes. The purpose of these cubes is to prevent the Subnautica "ocean surface" from clipping into the vehicle. This is important to maintain the illusion of the vehicle as an immersive experience.
 
 The best way I've found to do this is to create a child within WaterClipProxies and add a Cube 3D object to it. Then transform the scale of the gameobject that owns the cube rather than changing the cube itself. The cube will stretch and shrink and you can use it to paint a box over your whole vehicle.
 
@@ -77,7 +77,7 @@ The image shows the 3D cubes to help visualize the water clip proxies. Be sure t
 ## BoundingBox
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/bounding_box.png]]
 
-This is a single box (much like the WaterClipProxies boxes) that encompasses the wholeness of your vehicle. Your vehicle should be contained entirely within this box, and this should be the smallest such box that accomplishes that job. The purpose of this box is to give the little Build Bots a meaningful path to trace while they construct your vehicle.
+This is a single box (much like the WaterClipProxies boxes) that encompasses the wholeness of your vehicle. It must have a "Mesh Filter - Cube." Your vehicle should be contained entirely within this box, and this should be the smallest such box that accomplishes that job. The purpose of this box is to give the little Build Bots a meaningful path to trace while they construct your vehicle.
 
 The image shows the 3D cube to help visualize the bounding box. Be sure to disable or delete the cubes before exporting your AssetBundle.
 

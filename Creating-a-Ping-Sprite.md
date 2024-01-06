@@ -4,7 +4,7 @@
 
 2. Open the image in GIMP.
 
-3a. Use the Fuzzy Select tool to delete the background.
+3a. Delete the background.
 
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/ping_sprite/background_kill.png]]
 

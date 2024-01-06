@@ -16,7 +16,7 @@
 
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/ping_sprite/whitened.png]]
 
-5. Go to Filters > Edge Detect > Difference of Gaussians.
+5. Go to Filters > Edge Detect > Difference of Gaussians. Ensure your primary color is white and your secondary color is black.
 
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/ping_sprite/gaussianDifference.png]]
 

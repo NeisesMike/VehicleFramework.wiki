@@ -5,3 +5,7 @@ What do you need help with?
 [Exporting my vehicle in an AssetBundle](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/AssetBundles-and-Subnautica-Mods)
 
 [Writing the C# for my vehicle mod](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Writing-the-C%23-for-your-Vehicle-Mod)
+
+[Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
+
+[Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)

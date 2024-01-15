@@ -35,3 +35,5 @@
 8. Check the final image.
 
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/ping_sprite/final.png]]
+
+9. Ensure the Image is 128x128. Your vehicle sprite should take up only a small part of that.

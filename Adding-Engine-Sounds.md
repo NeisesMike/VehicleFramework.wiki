@@ -10,3 +10,5 @@ And instead of using `VehicleFramework.VoiceManager`, you'll use `VehicleFramewo
 
  
 [Okay, now go reference the Voice guide, but keep in mind the changes.](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
+
+If you need an example, download VehicleFramework from Nexus and see its EngineSounds folder.

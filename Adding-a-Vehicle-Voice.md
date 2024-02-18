@@ -37,7 +37,7 @@ There are only two things to do:
 * Register the voice
 * Make sure your vehicle uses the voice
 
-To register our voice, we'll invoke the appropriate method in the Start() of our BaseUnityPlugin. That way, we can be sure we only access the disk only once during the life of the mod. The string "Testjaw" here is exactly the name of the folder that holds our voice clips.
+To register our voice, we'll invoke the appropriate method in the Start() of our BaseUnityPlugin. That way, we can be sure we only access the disk only once during the life of the mod AND be sure we grab the files before we need them. The string "Testjaw" here is exactly the name of the folder that holds our voice clips.
 
 ```cs
 string modFolder = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);

@@ -5,7 +5,7 @@ You will learn:
 * How to format your audio clips
 * How to use VF to easily add your clips to the game
 
-### Vehicle Voice
+# Vehicle Voice
 There are 17 audio clips that the AutoPilot will sometimes play. You can see where that happens here
 
 [EnqueueClip](https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/df1ebf33cab0b3439674d8ab96a00cfc96e059d8/VehicleFramework/VehicleFramework/VehicleComponents/AutoPilotVoice.cs#L171)
@@ -17,7 +17,7 @@ Basically, the AutoPilot implements several interfaces:
 
 Each of which is a kind of event-trigger. The AutoPilot does not respond to every single event trigger, but it responds to many of them.
 
-### Audio Clips
+# Audio Clips
 
 Your audio clips _must_ be formatted as .ogg files because of the limited methods for importing audio to the game at run-time. The .ogg filetype is the only one VehicleFramework supports.
 
@@ -31,7 +31,7 @@ Your audio clips must be organized in a particular way to be easily picked up by
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/voice/top.png]]
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/voice/middle.png]]
 
-### Registering your Voice with Vehicle Framework
+# Registering your Voice with Vehicle Framework
 
 There are only two things to do:
 * Register the voice

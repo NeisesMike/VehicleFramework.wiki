@@ -37,16 +37,16 @@ There are only two things to do:
 * Register the voice
 * Make sure your vehicle uses the voice
 
-To register our voice, we'll invoke the appropriate method in the Start() of our BaseUnityPlugin. That way, we can be sure we only access the disk only once during the life of the mod.
+To register our voice, we'll invoke the appropriate method in the Start() of our BaseUnityPlugin. That way, we can be sure we only access the disk only once during the life of the mod. The string "Testjaw" here is exactly the name of the folder that holds our voice clips.
 
 ```cs
 string modFolder = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
-UWE.CoroutineHost.StartCoroutine(VehicleFramework.VoiceManager.RegisterVoice("WraithAI", modFolder));
+UWE.CoroutineHost.StartCoroutine(VehicleFramework.VoiceManager.RegisterVoice("Testjaw", modFolder));
 ```
 
 To configure ourvehicle to use the voice, we'll take action in the Start() of our vehicle.
 
 ```cs
-voice.voice = VehicleFramework.VoiceManager.GetVoice("WraithAI");
+voice.voice = VehicleFramework.VoiceManager.GetVoice("Testjaw"); // make sure this string matches the registration
 voice.blockVoiceChange = true; // only set this if you want your vehicle to exclusively use this voice
 ```

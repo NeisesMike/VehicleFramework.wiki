@@ -44,7 +44,7 @@ string modFolder = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Locatio
 UWE.CoroutineHost.StartCoroutine(VehicleFramework.VoiceManager.RegisterVoice("Testjaw", modFolder));
 ```
 
-To configure ourvehicle to use the voice, we'll take action in the Start() of our vehicle.
+To configure our vehicle to use the voice, we'll take action in the Start() of our vehicle.
 
 ```cs
 voice.voice = VehicleFramework.VoiceManager.GetVoice("Testjaw"); // make sure this string matches the registration

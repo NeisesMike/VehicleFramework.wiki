@@ -61,6 +61,7 @@ public class CreateAssetBundles
 1. Add a Sprite. You can do this by drag-and-dropping an image into the project window. You must then change the type of the image to "Sprite (2D and UI)."
 2. Put the Sprite in a SpriteAtlas. First use Assets>Create>SpriteAtlas to create an empty SpriteAtlas. Then click on the SpriteAtlas and look at the bottom where it says "Objects for Packing," and click the plus + sign to add your Sprite to the SpriteAtlas.
 3. Add the SpriteAtlas to your AssetBundle like normal.
+4. Make sure you set Unity to always pack sprites, or else your sprites will not actually be included in your AssetBundle. Search "Unity Sprite Packer Mode" for more information.
 
 ## Loading the AssetBundle
 First we must ensure we've included as a reference the file: `UnityEngine.AssetBundleModule.dll`.

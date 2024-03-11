@@ -77,7 +77,13 @@ The image shows the 3D cubes to help visualize the water clip proxies. Be sure t
 ## BoundingBox
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/bounding_box.png]]
 
-This is a single box (much like the WaterClipProxies boxes) that encompasses the wholeness of your vehicle. It must have a "Mesh Filter - Cube." Your vehicle should be contained entirely within this box, and this should be the smallest such box that accomplishes that job. The purpose of this box is to give the little Build Bots a meaningful path to trace while they construct your vehicle.
+This is a single box (much like the WaterClipProxies boxes) that encompasses the wholeness of your vehicle. Your vehicle should be contained entirely within this box, and this should be the smallest such box that accomplishes that job. The purpose of this box is twofold. First it, gives the little Build Bots a meaningful path to trace while they construct your vehicle. Second, it allows VF to determine whether your vehicle will fit (and how to place it) in a Moonpool or other dock.
+
+For docking:
+The BoundingBox GameObject must have a BoxCollider, and that BoxCollider must be inactive. The BoxCollider will draw a wireframe, and you should circumscribe your vehicle using that wireframe.
+
+For Build Bots:
+It must have a "Mesh Filter - Cube" that circumscribes the object. Soon, VF will be updated to remove this requirement, and the Build Bots will be able to use the BoxCollider described above.
 
 The image shows the 3D cube to help visualize the bounding box. Be sure to disable or delete the cubes before exporting your AssetBundle.
 

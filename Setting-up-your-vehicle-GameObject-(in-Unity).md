@@ -77,15 +77,11 @@ The image shows the 3D cubes to help visualize the water clip proxies. Be sure t
 ## BoundingBox
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/bounding_box.png]]
 
-This is a single box (much like the WaterClipProxies boxes) that encompasses the wholeness of your vehicle. Your vehicle should be contained entirely within this box, and this should be the smallest such box that accomplishes that job. The purpose of this box is twofold. First it, gives the little Build Bots a meaningful path to trace while they construct your vehicle. Second, it allows VF to determine whether your vehicle will fit (and how to place it) in a Moonpool or other dock.
+The BoundingBox should be a GameObject whose parent is the top-level vehicle. The BoundingBox should have a transform with localPosition and localScale as Vector3.zero and Vector3.one, respectively. The BoundingBox should have a BoxCollider. Only the BoxCollider should be modified to circumscribe the vehicle (don't adjust the transform).
+ 
+The purpose of this box is twofold. First it, gives the little Build Bots a meaningful path to trace while they construct your vehicle. Second, it allows VF to determine whether your vehicle will fit (and how to place it) in a Moonpool or Cyclops dock.
 
-For docking:
-The BoundingBox GameObject must have a BoxCollider, and that BoxCollider must be inactive. The BoxCollider will draw a wireframe, and you should circumscribe your vehicle using that wireframe.
-
-For Build Bots:
-It must have a "Mesh Filter - Cube" that circumscribes the object. Soon, VF will be updated to remove this requirement, and the Build Bots will be able to use the BoxCollider described above.
-
-The image shows the 3D cube to help visualize the bounding box. Be sure to disable or delete the cubes before exporting your AssetBundle.
+The image shows the 3D cube to help visualize the bounding box.
 
 ## PilotSeat
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/pilot_seat.png]]

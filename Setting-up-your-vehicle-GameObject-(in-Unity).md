@@ -122,6 +122,8 @@ Hatches have children that are important. Each child corresponds to a hatch goin
 
 In the above image, you can see how many cube objects were added to the hatch to create a walkable and nicely clickable interior hatch.
 
+For the Submersible case, the entry location is not used. Instead, the Submersible gets this value from its sole PilotSeat.
+
 ## UpgradesInterface
 It has a collider that corresponds to the touch interface of your upgrade slots. When the player clicks on this, they'll be shown the screen where they can insert and remove upgrade modules. Right now, this should be a cover for that part on your vehicle. When clicked, the cover will rotate away and reveal the inside.
 

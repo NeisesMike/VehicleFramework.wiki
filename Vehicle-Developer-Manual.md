@@ -1,3 +1,5 @@
+Try the new [Mega Video Guide](https://youtu.be/hNy66ixct9c)
+
 What do you need help with?
 
 [Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))

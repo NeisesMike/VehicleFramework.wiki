@@ -96,7 +96,7 @@ foreach (System.Object obj in arr)
 	{
 		SpriteAtlas thisAtlas = (SpriteAtlas)obj;
 		Sprite myRawSprite = thisAtlas.GetSprite("MY_SPRITE_NAME");
-		mySprite = new Atlas.Sprite(mySprite);
+		mySprite = new Atlas.Sprite(myRawSprite);
 	}
 	else if (obj.ToString().Contains("MY_GAMEOBJECT_NAME"))
 	{

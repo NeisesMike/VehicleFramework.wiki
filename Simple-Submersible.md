@@ -20,7 +20,7 @@ namespace Guppies
         public static VehicleAssets MyVehicleAssets;
         public void Start()
         {
-            MyVehicleAssets = AssetBundleInterface.GetVehicleAssetsFromBundle("assets/gupb", "GupB", "", "", "", "", "");
+            MyVehicleAssets = AssetBundleInterface.GetVehicleAssetsFromBundle("assets/gupb", "GupB");
             Submersible gupB = MyVehicleAssets.model.AddComponent<GupB>() as Submersible;
             VehicleRegistrar.RegisterVehicleLater(gupB);
         }

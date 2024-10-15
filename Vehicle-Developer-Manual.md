@@ -28,11 +28,21 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Pilot Seats](https://github.com/NeisesMike/VehicleFramework/wiki/Pilot-Seats)
 * [Hatches](https://github.com/NeisesMike/VehicleFramework/wiki/Hatches)
 * [Storage Spaces](https://github.com/NeisesMike/VehicleFramework/wiki/Storage)
-* [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
+* [Bounding Box](https://github.com/NeisesMike/VehicleFramework/wiki/Bounding-Box)
 * [Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
-* [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
 * [Custom Autopilot Voice](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
 * [Custom Engine Sounds](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-Engine-Sounds)
+* [Water Clip Proxies](https://github.com/NeisesMike/VehicleFramework/wiki/Water-Clip-Proxies)
+* [Canopy Windows](https://github.com/NeisesMike/VehicleFramework/wiki/Canopy-Windows)
+* [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
+
+### Submarine-Exclusive Optional Features
+
+* [Tether Sources](https://github.com/NeisesMike/VehicleFramework/wiki/Tether-Sources)
+* [Fabricator](https://github.com/NeisesMike/VehicleFramework/wiki/Fabricator)
+* [Control Panel](https://github.com/NeisesMike/VehicleFramework/wiki/Control-Panel)
+* [Navigation Lights](https://github.com/NeisesMike/VehicleFramework/wiki/Navigation-Lights)
+* [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
 
 ## Old Big Guides
 

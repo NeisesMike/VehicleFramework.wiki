@@ -19,15 +19,12 @@ If you can't see that window in the bottom right of your Unity Editor, you need 
 
 ### Add the BuildAssetBundles Script
 
-At the end of this section is a file you should put in a directory called exactly "Editor" in the Assets folder of your Unity project. The name "Editor" is critical because it is a [special folder name](https://docs.unity3d.com/Manual/SpecialFolders.html) in Unity: 
+First you must create a directory called exactly "Editor" in the "Assets" folder of your Unity project. The name "Editor" is critical because it is a [special folder name](https://docs.unity3d.com/Manual/SpecialFolders.html) in Unity: 
 
 ![](https://i.imgur.com/tUkAcH5.png)
 
- This adds a button to the bottom of the Assets menu in the Unity editor. So you should have the folder structure "Assets/Editor/thisFile".
+And here is the full text of the script:
 
-![](https://i.imgur.com/aAQsgbS.png)
-
-The button is called "Build AssetBundles," and it does exactly what it says.
 ```cs
 using UnityEditor;
 using System.IO;
@@ -48,6 +45,12 @@ public class CreateAssetBundles
     }
 }
 ```
+
+This adds a button to the bottom of the Assets menu in the Unity editor. So you should have the folder structure "Assets/Editor/thisFile".
+
+![](https://i.imgur.com/aAQsgbS.png)
+
+The button is called "Build AssetBundles," and it does exactly what it says.
 
 ### Build the AssetBundle
 

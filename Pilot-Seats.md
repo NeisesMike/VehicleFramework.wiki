@@ -1,4 +1,4 @@
-A pilot seat controls where the Player's body will go while they are controlling your vehicle. PilotSeat is actually not a field of ModVehicle, but it is a field in Submarine and Submersible:
+A pilot seat controls where the Player's body will go while they are controlling your vehicle. PilotSeat is actually not a field of ModVehicle, but it is a field in Submarine and Submersible. Notably, Drones do not have pilot seats.
 
 Submersibles have exactly one.
 ```cs

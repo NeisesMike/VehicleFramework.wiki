@@ -57,6 +57,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 There are dozens of other virtual fields in ModVehicle that you can override, but I'm not going to talk about them here. If you want to override those, you're an advanced user; you can probably figure it out yourself. If you need help, reach out on the [Vehicle Framework Discord Server](https://discord.com/invite/GnzX29KpKQ).
 
 ## Old Big Guides
+You probably don't want to use these. If you can find the information anywhere above, you should prefer it there. I don't think these guides have anything new to say, and a lot of their information is outdated. But I'm not comfortable killing them yet.
 
 * [Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))
 * [Writing the C# for my vehicle mod](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Writing-the-C%23-for-your-Vehicle-Mod)

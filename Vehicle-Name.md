@@ -1,4 +1,6 @@
-Your vehicle has two meaningful names: its Vehicle Name and its Prefab Name
+Your vehicle has two meaningful names: its Vehicle Name and its Prefab Name.
+
+To clarify, every Seamoth has the same Prefab Name, but a moon pool could be used to change each Seamoth's Vehicle Name.
 
 ## Vehicle Name
 This is the name of a specific vehicle. Each vehicle starts with a default name.

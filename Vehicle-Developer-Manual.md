@@ -16,10 +16,8 @@
 
 ### Optional Features for Vehicles
 
-[Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
-
-[Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
-
-[Custom Autopilot Voice](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
-
-[Custom Engine Sounds](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-Engine-Sounds)
+* [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
+* [Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
+* [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
+* [Custom Autopilot Voice](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
+* [Custom Engine Sounds](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-Engine-Sounds)

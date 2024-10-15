@@ -1,1 +1,11 @@
-beep
+* [Stealth Module](https://www.nexusmods.com/subnautica/mods/746)
+* [Impulse Speed Booster](https://www.nexusmods.com/subnautica/mods/1403)
+* [Ion Defense Capacitor](https://www.nexusmods.com/subnautica/mods/1404)
+* [Nano-Weave Barrier](https://www.nexusmods.com/subnautica/mods/1405)
+* [Sonar Module](https://www.nexusmods.com/subnautica/mods/1406)
+* [Solar Charging Module](https://www.nexusmods.com/subnautica/mods/1413)
+* [Crabsquid Protection](https://www.nexusmods.com/subnautica/mods/1609)
+* [Drone Range Upgrade](https://www.nexusmods.com/subnautica/mods/1733/)
+* [Thermal Charger](https://www.nexusmods.com/subnautica/mods/1768)﻿
+* [Drill Arm](https://www.nexusmods.com/subnautica/mods/1767)
+* ﻿﻿﻿[Scanner Arm](https://www.nexusmods.com/subnautica/mods/1824)

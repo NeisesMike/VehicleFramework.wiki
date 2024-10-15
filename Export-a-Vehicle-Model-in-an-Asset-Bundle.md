@@ -26,7 +26,7 @@ First you must create a directory called exactly "Editor" in the "Assets" folder
 
 ![](https://i.imgur.com/tUkAcH5.png)
 
-And here is the full text of the script:
+Inside the "Editor" folder you must create a script like this one. In fact, I use this exact text every time.
 
 ```cs
 using UnityEditor;

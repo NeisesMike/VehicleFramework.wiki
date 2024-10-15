@@ -1,4 +1,4 @@
-Your vehicle has two meaningful names: its default name and its GameObject name
+Your vehicle has two meaningful names: its Vehicle Name and its Prefab Name
 
 ## Vehicle Name
 This is the name of a specific vehicle. Each vehicle starts with a default name.

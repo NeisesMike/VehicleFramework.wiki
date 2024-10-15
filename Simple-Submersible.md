@@ -41,12 +41,29 @@ namespace Guppies
     public class GupB : Submersible
     {
         public override GameObject VehicleModel => MainPatcher.MyVehicleAssets.model;
-        public override GameObject CollisionModel => transform.Find("Hatch").gameObject;
-        public override VehiclePilotSeat PilotSeat => new VehiclePilotSeat { Seat = transform.Find("Seat").gameObject, ExitLocation = transform, LeftHandLocation = null, RightHandLocation = null, SitLocation = transform.Find("Seat").gameObject };
-        public override List<VehicleHatchStruct> Hatches => new List<VehicleHatchStruct> { new VehicleHatchStruct { Hatch = transform.Find("Hatch").gameObject, ExitLocation = transform, EntryLocation = transform, SurfaceExitLocation = transform } };
-        public override List<GameObject> CanopyWindows => new List<GameObject> { transform.Find("model/Bone/Windshield").gameObject };
+        public override GameObject CollisionModel => transform.Find("Hatch").gameObject; // The GupB's hatch covers the whole vehicle.
+        public override VehiclePilotSeat PilotSeat => new VehiclePilotSeat { 
+            Seat = transform.Find("Seat").gameObject, 
+            ExitLocation = transform, 
+            LeftHandLocation = null, 
+            RightHandLocation = null, 
+            SitLocation = transform.Find("Seat").gameObject
+        };
+        public override List<VehicleHatchStruct> Hatches => new List<VehicleHatchStruct> { 
+            new VehicleHatchStruct { 
+                Hatch = transform.Find("Hatch").gameObject, 
+                ExitLocation = transform, 
+                EntryLocation = transform, 
+                SurfaceExitLocation = transform 
+            } 
+        };
+        public override List<GameObject> CanopyWindows => new List<GameObject> { 
+            transform.Find("model/Bone/Windshield").gameObject 
+        };
         public override BoxCollider BoundingBoxCollider => transform.Find("BoundingBox").gameObject.GetComponent<BoxCollider>();
-        public override List<GameObject> WaterClipProxies => new List<GameObject> { transform.Find("WaterclipProxies").gameObject};
+        public override List<GameObject> WaterClipProxies => new List<GameObject> { 
+            transform.Find("WaterclipProxies").gameObject
+        };
     }
 }
 

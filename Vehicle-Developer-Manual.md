@@ -4,9 +4,12 @@
 
 ### Required Setup for New Vehicles
 
-[Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))
+1. You must already have a 3D model. This guide won't help you with this.
+2. You must import the 3D model into Unity and use the model [to create a prefab](https://docs.unity3d.com/Manual/CreatingPrefabs.html).
+3. You must add Colliders to your prefab in order to [create the vehicle's collision model]().
+4. You must [export your finished prefab in an AssetBundle](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/AssetBundles-and-Subnautica-Mods).
 
-[Exporting my vehicle in an AssetBundle](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/AssetBundles-and-Subnautica-Mods)
+[Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))
 
 [Writing the C# for my vehicle mod](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Writing-the-C%23-for-your-Vehicle-Mod)
 

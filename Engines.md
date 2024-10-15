@@ -7,7 +7,11 @@ ModVehicle has the field:
 public virtual ModVehicleEngine Engine { get; set; }
 ```
 
-Your vehicle will be given an engine if you don't set one here. But let's look at the ModVehicleEngine class anyway. These are perhaps its most important virtual fields.
+Your vehicle will be given an engine if you don't set one here. 
+
+## ModVehicleEngine Class
+
+But let's look at the ModVehicleEngine class anyway. These are perhaps its most important virtual fields.
 
 ```cs
 public abstract class ModVehicleEngine : MonoBehaviour
@@ -51,3 +55,11 @@ public virtual void DrainPower(Vector3 moveDirection)
 }
 ...
 }
+
+## Vehicle Framework Examples
+See [a few examples of engines used in Vehicle Framework](https://github.com/NeisesMike/VehicleFramework/tree/main/VehicleFramework/VehicleFramework/Engines).
+
+## Aircraft Library
+For more examples, see [AircraftLib](https://github.com/Bobasaur66/AircraftLib/wiki/Vehicle-Engines).
+
+AircraftLib adds several engines specifically for aircraft.

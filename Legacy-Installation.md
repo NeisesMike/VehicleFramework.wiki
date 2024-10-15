@@ -1,1 +1,5 @@
-beep
+There are several prerequisites to adding vehicles to your game.
+* Install [QModManager](https://www.nexusmods.com/subnautica/mods/201)
+* Install [SMLHelper](https://www.nexusmods.com/subnautica/mods/113)
+* Install [VehicleFramework](https://www.nexusmods.com/subnautica/mods/859)
+

@@ -33,12 +33,6 @@ This is the root GameObject of your vehicle. All other GameObjects of your vehic
 ### GameObject CollisionModel
 This refers to the collection of every collider that makes up the "exterior shell" of your vehicle. This field is not used at this time.
 
-### GameObject StorageRootObject
-This is an empty GameObject under which your items are stored. I think I can factor this out.
-
-### GameObject ModulesRootObject
-This is an empty GameObject under which your upgrades are stored. I think I can factor this out.
-
 ### List<VehiclePilotSeat> PilotSeats
 ```cs
 public struct VehiclePilotSeat
@@ -149,9 +143,6 @@ These are GameObjects which encompass the whole of your vehicle's interior space
 
 ### List<GameObject> CanopyWindows
 These are your windows, your transparent GameObjects. VehicleFramework will ensure the transparency is handled appropriately.
-
-### List<GameObject> NameDecals
-These objects will host the name of the vehicle on the side of the ship. That is, if you've named your ship "Dancing Sally," then that name will appear on this location on the exterior of your vehicle.
 
 ### List<GameObject> TetherSources
 These objects will ensure the player handles entering and exiting the vehicle in all cases. For example, if there are no tethers, you will not be able to warp out of the vehicle without falling to the ocean floor. These objects will be instantiated as spheres with radius 1.5f. Ideally, you should blanket your interior with empty GameObjects like this.

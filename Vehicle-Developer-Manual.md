@@ -10,9 +10,6 @@
 4. You must [export your finished prefab in an AssetBundle](https://github.com/NeisesMike/VehicleFramework/wiki/Export-a-Vehicle-Model-in-an-Asset-Bundle).
 5. Write the BepInEx plugin that will register your vehicle with Vehicle Framework.
 
-[Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))
-
-[Writing the C# for my vehicle mod](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Writing-the-C%23-for-your-Vehicle-Mod)
 
 ### Optional Features for Vehicles
 
@@ -22,3 +19,8 @@
 * [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
 * [Custom Autopilot Voice](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
 * [Custom Engine Sounds](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-Engine-Sounds)
+
+### Old Big Guides
+
+* [Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))
+* [Writing the C# for my vehicle mod](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Writing-the-C%23-for-your-Vehicle-Mod)

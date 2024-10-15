@@ -1,4 +1,6 @@
-If you have never written a Subnautica mod, this isn't the best place to start. The best place to start is [mroshaw's modding tutorial](https://mroshaw.github.io/).
+If you have never written a Subnautica mod, this isn't the best place to start.
+
+The best place to start is [mroshaw's modding tutorial](https://mroshaw.github.io/).
 
 [Video Guide to make a Submersible from scratch](https://www.youtube.com/watch?v=hNy66ixct9c&ab_channel=Mikjaw)
 

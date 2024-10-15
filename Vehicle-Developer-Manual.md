@@ -44,6 +44,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Tether Sources](https://github.com/NeisesMike/VehicleFramework/wiki/Tether-Sources)
 * [Fabricator](https://github.com/NeisesMike/VehicleFramework/wiki/Fabricator)
 * [Control Panel](https://github.com/NeisesMike/VehicleFramework/wiki/Control-Panel)
+* [Interior Lights](https://github.com/NeisesMike/VehicleFramework/wiki/Interior-Lights)
 * [Navigation Lights](https://github.com/NeisesMike/VehicleFramework/wiki/Navigation-Lights)
 * [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
 

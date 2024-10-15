@@ -1,1 +1,1 @@
-beep
+Watch the [video guide](https://www.youtube.com/watch?v=DDHE1kHQTQc&ab_channel=Mikjaw) if you prefer that sort of thing.

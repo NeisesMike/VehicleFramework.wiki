@@ -4,6 +4,8 @@ It has buttons that control various parts of the vehicle.
 
 For example, this is the only way to control flood lights.
 
+## Overview
+
 Submarine has the field:
 ```cs
 public virtual GameObject ControlPanel => null;
@@ -26,3 +28,5 @@ buttonPower = transform.Find("9").gameObject;
 ```
 
 You must also let those buttons have the MarmosetUber shader applied to them. The only reason they would not have the Marmoset shader is if you specifically said they shouldn't. If your control panel is a normal part of the vehicle, it will have the shader applied to it. That's almost always a good thing.
+
+The Control Panel feature is admittedly a messy one. It's better than ever, but there's a lot of room for improvement!

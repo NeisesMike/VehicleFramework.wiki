@@ -22,6 +22,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 ## Optional Features for Vehicles
 
 * [Headlights and Floodlights](https://github.com/NeisesMike/VehicleFramework/wiki/Lights)
+* [Upgrades Interfaces](https://github.com/NeisesMike/VehicleFramework/wiki/Upgrades-Interface)
 * [Vehicle Names](https://github.com/NeisesMike/VehicleFramework/wiki/Vehicle-Name)
 * [Pilot Seats](https://github.com/NeisesMike/VehicleFramework/wiki/Pilot-Seats)
 * [Hatches](https://github.com/NeisesMike/VehicleFramework/wiki/Hatches)

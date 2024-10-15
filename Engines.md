@@ -9,7 +9,7 @@ public virtual ModVehicleEngine Engine { get; set; }
 
 Your vehicle will be given an engine if you don't set one here. But let's look at the ModVehicleEngine class anyway. These are perhaps its most important virtual fields.
 
-```
+```cs
 public abstract class ModVehicleEngine : MonoBehaviour
 {
 ...

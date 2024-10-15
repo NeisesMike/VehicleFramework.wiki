@@ -8,6 +8,7 @@
 2. You must import the 3D model into Unity and use the model [to create a prefab](https://docs.unity3d.com/Manual/CreatingPrefabs.html).
 3. You must add Colliders to your prefab in order to [create the vehicle's collision model](https://github.com/NeisesMike/VehicleFramework/wiki/Collision-Model).
 4. You must [export your finished prefab in an AssetBundle](https://github.com/NeisesMike/VehicleFramework/wiki/Export-a-Vehicle-Model-in-an-Asset-Bundle).
+5. Write the BepInEx plugin that will register your vehicle with Vehicle Framework.
 
 [Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))
 

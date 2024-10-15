@@ -33,6 +33,20 @@ namespace Guppies
 ### GupB.cs
 This provides a simple implementation of a Submersible. The GupB has a [Collision Model](), a [PilotSeat](), a [Hatch](), a [Canopy Window](), a [Bounding Box Collider](), and a set of [Water Clip Proxies](). I think this is the minimal collection of things that make a vehicle sensible and usable in the game.
 
+Everywhere you see "transform.Find" is somewhere I'm traversing the transform hierarchy of my vehicle's GameObject to find a specific GameObject within it. For reference, my vehicle has a transform hierarchy like this:
+```
+GupB
+> Hatch
+> Seat
+> model
+>> Bone
+>>> Windshield
+> BoundingBox
+> WaterClipProxies
+```
+
+But your vehicle is probably setup differently. So pay close attention to your vehicle's transform hierarchy and the names you gave the objects inside your vehicle!
+
 ```cs
 using System.Collections.Generic;
 using UnityEngine;

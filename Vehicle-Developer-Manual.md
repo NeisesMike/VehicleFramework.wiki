@@ -37,6 +37,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Crush Damage](https://github.com/NeisesMike/VehicleFramework/wiki/Crush-Damage)
 * [Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
 * [Custom Autopilot Voice](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
+* [Custom Engines](https://github.com/NeisesMike/VehicleFramework/wiki/Engines)
 * [Custom Engine Sounds](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-Engine-Sounds)
 * [Water Clip Proxies](https://github.com/NeisesMike/VehicleFramework/wiki/Water-Clip-Proxies)
 * [Canopy Windows](https://github.com/NeisesMike/VehicleFramework/wiki/Canopy-Windows)

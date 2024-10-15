@@ -2,7 +2,7 @@
 
 [Video Guide to make a Submarine out of a Submersible](https://www.youtube.com/watch?v=5QOCpUdpT-I&ab_channel=Mikjaw)
 
-### Required Steps for New Vehicles
+## Required Steps for New Vehicles
 
 1. You must already have a 3D model. This guide won't help you with this.
 2. You must import the 3D model into Unity and use the model [to create a prefab](https://docs.unity3d.com/Manual/CreatingPrefabs.html).
@@ -13,7 +13,7 @@
 
 After that, you should be able to start Subnautica to test your mod.
 
-### Testing your mod.
+## Testing your Mod
 
 When you start the game, your mod will try to register your vehicle with Vehicle Framework. But things don't always go right the first time. If you're like me, you will probably have a "transform.Find" problem at least once. Double check your transform paths!
 
@@ -42,7 +42,7 @@ Here's another example of an error you might see:
 ```
 In this case, you provided a headlight but didn't provide a VolumetricLight. VF won't allow that because its weird to see a light without the visible cone. Go back and add the volumetric light and try again.
 
-### Optional Features for Vehicles
+## Optional Features for Vehicles
 
 * [Headlights and Floodlights](https://github.com/NeisesMike/VehicleFramework/wiki/Lights)
 * [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)

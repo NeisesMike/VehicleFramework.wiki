@@ -24,6 +24,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Headlights and Floodlights](https://github.com/NeisesMike/VehicleFramework/wiki/Lights)
 * [Vehicle Names](https://github.com/NeisesMike/VehicleFramework/wiki/Vehicle-Name)
 * [Pilot Seats](https://github.com/NeisesMike/VehicleFramework/wiki/Pilot-Seats)
+* [Hatches](https://github.com/NeisesMike/VehicleFramework/wiki/Hatches)
 * [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
 * [Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
 * [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)

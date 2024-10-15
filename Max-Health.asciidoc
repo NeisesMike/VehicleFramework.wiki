@@ -1,0 +1,17 @@
+You know what this is.
+
+## Overview
+
+ModVehicle has the field:
+```cs
+public virtual int MaxHealth => 100;
+```
+
+For reference, here are some other Max Health values:
+
+* Seamoth: 200
+* Prawn: 600
+* Odyssey: 667
+* Atrama: 1000
+* Abyss: 1250
+* Cyclops: 1500

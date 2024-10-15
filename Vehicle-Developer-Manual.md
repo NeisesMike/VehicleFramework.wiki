@@ -45,6 +45,7 @@ In this case, you provided a headlight but didn't provide a VolumetricLight. VF 
 ## Optional Features for Vehicles
 
 * [Headlights and Floodlights](https://github.com/NeisesMike/VehicleFramework/wiki/Lights)
+* [Vehicle Names](https://github.com/NeisesMike/VehicleFramework/wiki/Vehicle-Name)
 * [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
 * [Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
 * [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)

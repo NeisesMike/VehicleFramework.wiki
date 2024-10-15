@@ -11,11 +11,14 @@ Initialize engine version: 2019.2.17f1 (441)
 ```
 
 ### Assign your Prefab to an AssetBundle
-By this point, you should already have a prefab designated to be part of an AssetBundle, like this:
+
+When you select your prefab in the Assets window, this pane will appear in the bottom left:
 
 ![](https://i.imgur.com/WnPrNQN.png)
 
-If you can't see that window in the bottom right of your Unity Editor, you need to select your prefab. If you don't have a prefab, then you need to [go back a step](https://github.com/NeisesMike/VehicleFramework/wiki/Vehicle-Developer-Manual) and [create one](https://docs.unity3d.com/Manual/CreatingPrefabs.html).
+If you don't have a prefab, then you need to [go back a step](https://github.com/NeisesMike/VehicleFramework/wiki/Vehicle-Developer-Manual) and [create one](https://docs.unity3d.com/Manual/CreatingPrefabs.html).
+
+Next to the word "AssetBundle" there is a drop down menu. In there, you can create a new AssetBundle name and choose it for your prefab. See how I have an Asset Bundle named "atrama." Sometimes you have to click the drop down menu a few times for it to work. It's bad and that's not my fault.
 
 ### Add the BuildAssetBundles Script
 

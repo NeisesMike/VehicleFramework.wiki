@@ -21,6 +21,8 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 
 ## Optional Features for Vehicles
 
+* [Max Health](https://github.com/NeisesMike/VehicleFramework/wiki/Max-Health)
+* [Mass](https://github.com/NeisesMike/VehicleFramework/wiki/Mass)
 * [Recipe](https://github.com/NeisesMike/VehicleFramework/wiki/Recipe)
 * [Batteries](https://github.com/NeisesMike/VehicleFramework/wiki/Batteries)
 * [Upgrades Interfaces](https://github.com/NeisesMike/VehicleFramework/wiki/Upgrades-Interface)

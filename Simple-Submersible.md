@@ -2,6 +2,7 @@
 A Vehicle Framework vehicle mod typically has at least two files: the main patcher and the vehicle class. Here I'll call those MainPatcher.cs and GupB.cs for clarity. The GupB is a part of a new collection of vehicles I'm working on now.
 
 ### MainPatcher.cs
+The Main Patcher is the entry point for our mod into the game. This is the first file that BepInEx sees, and we use it to load our asset bundle and register our vehicle with Vehicle Framework.
 ```cs
 using BepInEx;
 using VehicleFramework;
@@ -22,7 +23,7 @@ namespace Guppies
         {
             MyVehicleAssets = AssetBundleInterface.GetVehicleAssetsFromBundle("assets/gupb", "GupB");
             Submersible gupB = MyVehicleAssets.model.AddComponent<GupB>() as Submersible;
-            VehicleRegistrar.RegisterVehicleLater(gupB);
+            VehicleRegistrar.RegisterVehicleLater(gupB); // I don't care to do anything after registration.
         }
     }
 }
@@ -30,6 +31,8 @@ namespace Guppies
 ```
 
 ### GupB.cs
+This provides a simple implementation of a Submersible. The GupB has a [Collision Model](), a [PilotSeat](), a [Hatch](), a [Canopy Window](), a [Bounding Box Collider](), and a set of [Water Clip Proxies](). I think this is the minimal collection of things that make a vehicle sensible and usable in the game.
+
 ```cs
 using System.Collections.Generic;
 using UnityEngine;

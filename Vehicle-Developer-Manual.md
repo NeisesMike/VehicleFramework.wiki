@@ -47,6 +47,9 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Navigation Lights](https://github.com/NeisesMike/VehicleFramework/wiki/Navigation-Lights)
 * [Custom Colors](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Mod-Vehicles-and-Custom-Colors)
 
+## To Infinity and Beyond
+There are dozens of other virtual fields in ModVehicle that you can override, but I'm not going to talk about them here. If you want to override those, you're an advanced user; you can probably figure it out yourself. If you need help, reach out on the [Vehicle Framework Discord Server](https://discord.com/invite/GnzX29KpKQ).
+
 ## Old Big Guides
 
 * [Setting up my vehicle in Unity](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Setting-up-your-vehicle-GameObject-(in-Unity))

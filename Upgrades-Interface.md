@@ -1,12 +1,18 @@
 The upgrades interface is what the player will touch in order to add, remove, and swap upgrade modules. When the player clicks this, it will bring up the PDA page for doing these things.
 
-ModVehicle has the following field:
+ModVehicle has the following fields:
 
 ```cs
 public virtual List<VehicleParts.VehicleUpgrades> Upgrades => new List<VehicleParts.VehicleUpgrades>();
+public virtual int NumModules => 4;
+public virtual bool HasArms => false;
 ```
 
-So a ModVehicle can actually have several upgrades interfaces.
+NumModules defines how many upgrades your vehicle can accept.
+
+HasArms controls whether your vehicle can accept arm upgrades. If true, 2 extra upgrade slots are added in addition to NumModules.
+
+A ModVehicle can actually have several upgrades interfaces.
 
 Here is the definition of the VehicleUpgrades struct.
 

@@ -2,14 +2,16 @@
 
 [Video Guide to make a Submarine out of a Submersible](https://www.youtube.com/watch?v=5QOCpUdpT-I&ab_channel=Mikjaw)
 
+[mroshaw's Excellent Modding Tutorial](https://mroshaw.github.io/)
+
 ## Required Steps for New Vehicles
 
 1. You must already have a 3D model. This guide won't help you with this.
 2. You must import the 3D model into Unity and use the model [to create a prefab](https://docs.unity3d.com/Manual/CreatingPrefabs.html).
 3. You must add Colliders to your prefab in order to [create the vehicle's collision model](https://github.com/NeisesMike/VehicleFramework/wiki/Collision-Model).
 4. You must [export your finished prefab in an AssetBundle](https://github.com/NeisesMike/VehicleFramework/wiki/Export-a-Vehicle-Model-in-an-Asset-Bundle).
-5. Build the [BepInEx plugin that will register your vehicle with Vehicle Framework](https://github.com/NeisesMike/VehicleFramework/wiki/Simple-Submersible).
-6. Put the .dll from your plugin in the same folder as your AssetBundle and put them both in the BepInEx plugins folder.
+5. You must build the [BepInEx plugin that will register your vehicle with Vehicle Framework](https://github.com/NeisesMike/VehicleFramework/wiki/Simple-Submersible).
+6. You must put the .dll from your plugin and your AssetBundle in the BepInEx plugins folder.
 
 After that, you should be able to start Subnautica to [test your mod](https://github.com/NeisesMike/VehicleFramework/wiki/Testing-your-Vehicle).
 

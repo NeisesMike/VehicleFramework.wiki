@@ -37,6 +37,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Water Clip Proxies](https://github.com/NeisesMike/VehicleFramework/wiki/Water-Clip-Proxies)
 * [Canopy Windows](https://github.com/NeisesMike/VehicleFramework/wiki/Canopy-Windows)
 * [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
+* [Lava Larva Attach Points](https://github.com/NeisesMike/VehicleFramework/wiki/Lava-Larva-Attach-Points)
 
 ### Submarine-Exclusive Optional Features
 

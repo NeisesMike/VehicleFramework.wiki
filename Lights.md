@@ -7,7 +7,10 @@ You can use Vehicle Framework to add headlights and floodlights.
 **Floodlights** are lights you can toggle on a Submarine's control panel. They can light any direction.
 
 Here is an example of a good transform hierarchy for lights. Notice how each light has its own volumetric light.
+
 [[https://github.com/NeisesMike/SubnauticaAtramaVehicle/blob/main/Images/wiki/hierarchy/lights_parent.png]]
+
+The lights of your vehicle must have "light" in their name. This is so no shader is applied to the lights. In the lights_parent breakout image above, the example objects here are those such as the "headlights3" and "floodlights4" objects. Those objects will be appropriately skipped by Vehicle Framework.
 
 ### Overview
 

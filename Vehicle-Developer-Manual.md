@@ -35,6 +35,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Storage Spaces](https://github.com/NeisesMike/VehicleFramework/wiki/Storage)
 * [Bounding Box](https://github.com/NeisesMike/VehicleFramework/wiki/Bounding-Box)
 * [Crush Damage](https://github.com/NeisesMike/VehicleFramework/wiki/Crush-Damage)
+* [Cameras](https://github.com/NeisesMike/VehicleFramework/wiki/Cameras)
 * [Creating a Ping Sprite](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Creating-a-Ping-Sprite)
 * [Custom Autopilot Voice](https://github.com/NeisesMike/SubnauticaAtramaVehicle/wiki/Adding-a-Vehicle-Voice)
 * [Custom Engines](https://github.com/NeisesMike/VehicleFramework/wiki/Engines)

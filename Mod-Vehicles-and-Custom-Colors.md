@@ -7,10 +7,9 @@ Vehicle Framework requires these things to be successful. Their purpose is so th
 ### Three Promises
 1. You must provide a GameObject called "ColorPicker" when you implement your ModVehicle class.
 2. You must name materials you wish to color one of the following:
-* MainExterior
-* PrimaryAccent
-* SecondaryAccent
-* NameLabel
+* ExteriorMainColor
+* ExteriorPrimaryAccent
+* ExteriorSecondaryAccent
 3. You must implement four functions to actually do "the repainting" of your vehicle. (for now, sorry it's so many)
 
 ### More about Promise 1

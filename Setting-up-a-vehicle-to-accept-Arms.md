@@ -39,7 +39,7 @@ public struct VehicleArmsProxy
 
 The original*Arm fields should be set if your vehicle has arms that come standard. If you set these GameObjects, then the original arms will disappear when arm upgrades are added. The upgrade arms will replace the original arms. See the Crush for an example.
 
-The *ArmPlacement fields dictate where upgrade arms should be placed. If you don't set these, then arms will flank the pilot position in a way reminiscent of the Prawn (they'll be about half a meter to the left and right of the player's piloting position).
+The *ArmPlacement fields dictate where upgrade arms should be placed. If you don't set these, then arms will flank the pilot position in a way reminiscent of the Prawn (they'll be about half a meter to the left and right of the player's piloting position). As usual, z-positive (blue arrow) points forward, and y-positive (greenish arrow) points up.
 
 ## Example
 

@@ -7,10 +7,10 @@ There are several distinct types of upgrade, and I will describe them here.
 You can view their source [in the repo, here.](https://github.com/NeisesMike/VehicleFramework/tree/main/VehicleFramework/VehicleFramework/UpgradeTypes)
 
 This page will have information common to all ModVehicleUpgrades, but here are specific guides:
-* [Selectable]()
-* [SelectableChargeable]()
-* [Toggleable]()
-* [Arm]()
+* [Selectable](https://github.com/NeisesMike/VehicleFramework/wiki/Selectable-Upgrades)
+* [SelectableChargeable](https://github.com/NeisesMike/VehicleFramework/wiki/Selectable-Chargeable-Upgrades)
+* [Toggleable](https://github.com/NeisesMike/VehicleFramework/wiki/Toggleable-Upgrades)
+* [Arm](https://github.com/NeisesMike/VehicleFramework/wiki/Arm-Upgrades)
 
 
 # Overview

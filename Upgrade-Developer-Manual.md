@@ -12,6 +12,7 @@ This page will have information common to all ModVehicleUpgrades, but here are s
 * [Toggleable](https://github.com/NeisesMike/VehicleFramework/wiki/Toggleable-Upgrades)
 * [Arm](https://github.com/NeisesMike/VehicleFramework/wiki/Arm-Upgrades)
 
+This page serves as the guide for `Passive` modules.
 
 # Overview
 

@@ -28,9 +28,9 @@ public virtual void OnRepeat(ToggleActionParams param)
 }
 ```
 
-* `RepeatRate ` is a length of time in seconds. Once the upgrade is activated, it will do `OnRepeat` every `RepeatRate` seconds.
-* `TimeToFirstActivation ` is a length of time in seconds. Once the upgrade is activated, it will wait `TimeToFirstActivation` seconds before it invokes `OnRepeat`.
-* `EnergyCostPerActivation ` is how much energy the vehicle will spend every time `OnRepeat` happens.
+* `RepeatRate` is a length of time in seconds. Once the upgrade is activated, it will do `OnRepeat` every `RepeatRate` seconds.
+* `TimeToFirstActivation` is a length of time in seconds. Once the upgrade is activated, it will wait `TimeToFirstActivation` seconds before it invokes `OnRepeat`.
+* `EnergyCostPerActivation` is how much energy the vehicle will spend every time `OnRepeat` happens.
 * `OnRepeat` is the periodic action the upgrade will take so long as it is toggled.
 
 Here is the definition of the `ToggleActionParams` struct:

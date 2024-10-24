@@ -146,3 +146,23 @@ public override bool OnArmAltUse(ArmActionParams param)
 ```
 
 Notice the Scanner Arm makes no use of the `cooldown` out parameter. This could be useful if you want to implement something like a torpedo launcher, where you want to enforce a delay between shots of the gun.
+
+# Prawn-only Virtual Methods
+```cs
+public virtual void Update(GameObject arm, Vehicle vehicle, ref Quaternion aimDirection)
+{
+    // take action every frame, and possible update the arm's Aim Direction.
+}
+public virtual void OnPilotExit(GameObject arm, Vehicle vehicle)
+{
+    // reset the arm if need be
+}
+public virtual GameObject GetInteractableRoot(GameObject arm, Vehicle vehicle, GameObject target)
+{
+    // target is the camera's LookTarget.
+    // the return value becomes Exosuit.activeTarget,
+    // which influences OnHandHover GUI notifications,
+    // and can be useful in arm logic
+    return null;
+}
+```

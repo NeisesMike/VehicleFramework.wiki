@@ -2,6 +2,8 @@ Arm upgrades are the most complex type of upgrade.
 
 Unlike other upgrades, they require you to supply an arm model. At least for now.
 
+Unless you specify otherwise during registration, ModVehicleArm upgrades will also be made available for the Prawn.
+
 # Overview
 
 To implement an Arm upgrade, implement the abstract class

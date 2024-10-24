@@ -16,7 +16,7 @@ public override QuickSlotType QuickSlotType => QuickSlotType.SelectableChargeabl
 Don't change this!
 
 # Virtual Fields
-The Selectable upgrades has only a few new fields over `ModVehicleUpgrade`:
+The Selectable Chargeable upgrade has only a few new fields over `ModVehicleUpgrade`:
 
 ```cs
 public virtual float MaxCharge => 0;

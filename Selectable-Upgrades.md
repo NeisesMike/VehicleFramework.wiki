@@ -16,7 +16,7 @@ public override QuickSlotType QuickSlotType => QuickSlotType.Selectable;
 Don't change this!
 
 # Virtual Fields
-The Selectable upgrades has only a few new fields over `ModVehicleUpgrade`:
+The Selectable upgrade has only a few new fields over `ModVehicleUpgrade`:
 
 ```cs
 public virtual float Cooldown => 0;

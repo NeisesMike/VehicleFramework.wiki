@@ -45,3 +45,12 @@ public struct ToggleActionParams
 ```
 
 It's a lot like `AddActionParams`, so look at the `ModVehicleUpgrade` guide to understand more.
+
+Here is an example from the Sonar Module:
+```cs
+public override void OnRepeat(ToggleActionParams param)
+{
+    SNCameraRoot.main.SonarPing();
+    FMODUWE.PlayOneShot("event:/sub/seamoth/sonar_loop", param.vehicle.transform.position, 1f);
+}
+```

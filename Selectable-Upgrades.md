@@ -42,3 +42,18 @@ public struct SelectableActionParams
 ```
 
 It's a lot like `AddActionParams`, so look at the `ModVehicleUpgrade` guide to understand more.
+
+Here is an example from the Ion Defense Capacitor Module:
+```cs
+public override void OnSelected(SelectableActionParams param)
+{
+    FMODUWE.PlayOneShot("event:/tools/gravcannon/repulse", param.vehicle.transform.position, 1f);
+    IEnumerator manageInvincibility(Vehicle thisVehicle)
+    {
+        thisVehicle.GetComponent<LiveMixin>().invincible = true;
+        yield return new WaitForSeconds(invincibilityDuration);
+        thisVehicle.GetComponent<LiveMixin>().invincible = false;
+    }
+    Player.main.StartCoroutine(manageInvincibility(param.vehicle));
+}
+```

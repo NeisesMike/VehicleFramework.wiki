@@ -1,1 +1,186 @@
-beep
+Every ModVehicle (as of now) can accept upgrades. But maybe in the future there will be one that can't.
+
+Upgrades change the functionality of the vehicle somehow. There's wide variety.
+
+There are several distinct types of upgrade, and I will describe them here.
+
+You can view their source [in the repo, here.](https://github.com/NeisesMike/VehicleFramework/tree/main/VehicleFramework/VehicleFramework/UpgradeTypes)
+
+This page will have information common to all ModVehicleUpgrades, but here are specific guides:
+* [Selectable]()
+* [SelectableChargeable]()
+* [Toggleable]()
+* [Arm]()
+
+
+# Overview
+
+The base upgrade class has many virtual fields, but only three abstract fields:
+```cs
+namespace VehicleFramework.UpgradeTypes
+{
+  public abstract class ModVehicleUpgrade
+  {
+    public abstract string ClassId { get; }
+    public abstract string DisplayName { get; }
+    public abstract string Description { get; }
+  }
+}
+```
+
+That means the only thing you are required to do when implementing a ModVehicleUpgrade is to supply a ClassId, DisplayName, and Description.
+* ClassId: This is a unique name. It will be used for the spawn command. For example, `spawn solarcharger`
+* DisplayName: This is the name that will be shown in the PDA and crafting menus. It doesn't have to be unique.
+* Description: This text will be shown in the PDA and crafting menus. It should tell about what your upgrade is or does.
+
+But if you only implement these, your upgrade probably will not be very interesting!
+
+# Registration
+
+Registration can happen in a single line inside your main patch. See this example from the SolarCharging upgrade:
+```cs
+using BepInEx;
+
+namespace SolarChargingModule
+{
+    public class SolarChargingModule: ModVehicleUpgrade
+    {
+        // implementation
+    }
+    [BepInPlugin("com.mikjaw.subnautica.solarchargingmodule.mod", "SolarChargingModule", "1.2")]
+    [BepInDependency("com.snmodding.nautilus")]
+    [BepInDependency(VehicleFramework.PluginInfo.PLUGIN_GUID, VehicleFramework.PluginInfo.PLUGIN_VERSION)]
+    public class MainPatcher : BaseUnityPlugin
+    {
+        public void Start()
+        {
+            VehicleFramework.Admin.UpgradeRegistrar.RegisterUpgrade(new SolarChargingModule());
+        }
+    }
+}
+```
+
+By default, your upgrade will be made available for all ModVehicles, Seamoths, and Prawns. But you might not want that. So you can register in a slightly different way. See this example for the DroneRange upgrade that can only be accepted by ModVehicles.
+
+```cs
+using BepInEx;
+namespace DroneRange
+{
+    public class DroneRangeUpgrade : ModVehicleUpgrade
+    {
+        // implementation
+    }
+    [BepInPlugin("com.mikjaw.subnautica.dronerange.mod", "DroneRange", "1.2")]
+    [BepInDependency("com.snmodding.nautilus")]
+    [BepInDependency(VehicleFramework.PluginInfo.PLUGIN_GUID, VehicleFramework.PluginInfo.PLUGIN_VERSION)]
+    public class MainPatcher : BaseUnityPlugin
+    {
+        public void Start()
+        {
+            VehicleFramework.Admin.UpgradeCompat compat = new VehicleFramework.Admin.UpgradeCompat
+            {
+                skipCyclops = true,
+                skipModVehicle = false,
+                skipSeamoth = true,
+                skipExosuit = true
+            };
+            VehicleFramework.Admin.UpgradeRegistrar.RegisterUpgrade(new DroneRangeUpgrade(), compat);
+        }
+    }
+}
+```
+
+
+# Virtual Fields
+The `ModVehicleUpgrade` class also has many virtual fields. You can override these if you like. Let's start with the most important ones and work our way down through them all.
+
+
+### public virtual List<Assets.Ingredient> Recipe => new List<Assets.Ingredient> { new Assets.Ingredient(TechType.Titanium, 1) };
+There isn't much to say about the recipe. This is how the player will build the upgrade.
+
+### public virtual void OnAdded(AddActionParams param)
+This is a method that will be invoked when the upgrade is added to a vehicle.
+Here is the definition of the AddActionParams struct:
+```cs
+public struct AddActionParams
+{
+    public Vehicle vehicle;
+    public int slotID;
+    public TechType techType;
+    public bool isAdded;
+}
+```
+
+Here is an example of how the SolarChargingModule uses this method:
+```cs
+public override void OnAdded(AddActionParams param)
+{
+    param.vehicle.gameObject.EnsureComponent<VFSolarCharger>().numChargers = param.vehicle.GetCurrentUpgrades().Where(x => x.Contains("SolarChargingModule")).Count();
+}
+```
+
+So clearly `param.vehicle` is a critical field. Please note that `param.vehicle` is of type `Vehicle` and not of type `ModVehicle.` This is for compatibility with the Seamoth and Prawn!
+
+### public virtual void OnRemoved(AddActionParams param)
+This is a method that will be invoked when the upgrade is removed from a vehicle. See the OnAdded section above.
+
+### public virtual QuickSlotType QuickSlotType => QuickSlotType.Passive;
+This determines what type of upgrade your ModVehicleUpgrade will be. There are several types:
+* Passive: takes action only when added or removed
+* Selectable: like Passive, but can be activated by the player
+* SelectableChargeable: like Selectable, but can be charged
+* Toggleable: like Passive, but takes repeated action as long as the Player has it activated
+
+### public virtual Atlas.Sprite Icon => MainPatcher.UpgradeIcon;
+Give your ModVehicleUpgrade a distinct icon that will appear in the PDA and crafting menu.
+
+### public virtual Color Color => Color.red;
+Ha ha, make the physical upgrade take on a different color scheme 😎
+
+### public virtual float CraftingTime => 3f;
+Make the fabricator take a bit longer or shorter to finish building the upgrade.
+
+### public virtual CraftTree.Type FabricatorType => CraftTree.Type.Workbench;
+If you don't want the upgrade to appear at the Modification station (workbench), override this field. `Fabricator` is a reasonable option.
+
+
+### public virtual bool UnlockAtStart => true;
+Override this to false if you want the player to have to unlock your ModVehicleUpgrade during gameplay.
+
+### public virtual TechType UnlockWith => TechType.Workbench;
+Override this to specify with what other unlockable your ModVehicleUpgrade should be unlocked. By default, upgrades that are not unlocked at start will be unlocked when the modification station (workbench) is unlocked.
+
+### public virtual string UnlockedMessage => "New vehicle upgrade acquired";
+If the player unlocks your ModVehicleUpgrade during gameplay, this text will appear in the pop-up window when they do so.
+
+### public virtual Sprite UnlockedSprite => null;
+If the player unlocks your ModVehicleUpgrade during gameplay, this image will appear in the pop-up window when they do so.
+
+### public virtual string TabName => Admin.Utils.UpgradePathToString(Admin.Utils.UpgradePath.ModVehicle);
+If you want to specify a new fabricator path, override this field. Otherwise, your upgrade will go in the normal VF tabs. If you want to create a new tab, you'll need to do that sometime before Gameplay starts, like this:
+
+```cs
+string[] mvUpgradesPath = { "MVUM" };
+Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, mvUpgradesPath[0], LocalizationManager.GetString(EnglishString.MVModules), MainPatcher.ModVehicleIcon);
+Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, "MVDM", LocalizationManager.GetString(EnglishString.MVDepthModules), MainPatcher.ModVehicleIcon, mvUpgradesPath);
+Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, UpgradePathToString(UpgradePath.ModVehicle), "Mod Vehicle Common Modules", MainPatcher.ModVehicleIcon, mvUpgradesPath);
+```
+
+You'll also need to override this next field:
+
+### public virtual string[] StepsToFabricatorTab => new string[] { "MVUM", TabName };
+If you want to specify a new fabricator path, override this field. Notice "MVUM" is the same as above, and in fact this field references the field above. This is a lot like a typical file path.
+
+# Instance Fields
+
+### public UpgradeTechTypes TechTypes { get; internal set; }
+This field has all the techtypes for all versions of your upgrade. There's a different techtype for ModVehicles, Seamoths, and Prawns.
+
+### public List<CraftData.Ingredient> GetRecipe()
+This method returns the recipe for your upgrade. It only differs from `Recipe` when `ExtendRecipe` has been used.
+
+### public void ExtendRecipe(Assets.Ingredient ingredient)
+This method can be used to add ingredients to your `Recipe` but when you don't know the techtype for the ingredient at compile-time. This is useful to make multi-level upgrades that use previous versions as ingredients. For example, depth 2 uses depth 1 as an ingredient.
+
+### public bool HasTechType(TechType tt)
+This method returns whether the input techtype is any techtype associated with your upgrade. So if you input the Seamoth version's techtype, it returns true. If you input the ModVehicle or Prawn techtypes, it also returns true.

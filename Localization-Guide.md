@@ -173,3 +173,5 @@ And that's it! Vehicle Framework takes care of everything else, which includes:
 * knowing what language the player has chosen
 * loading your localization files
 * dereferencing your localized string
+
+There's something important to note. Sometimes, a string is read one time and registered for the duration of the game being open. This can result in strings apparently localizing incorrectly, and it can be remedied by rebooting the game. For example, the Void Depth Upgrade localization happens once at boot, when the upgrade `Craftable` is registered with Nautilus.

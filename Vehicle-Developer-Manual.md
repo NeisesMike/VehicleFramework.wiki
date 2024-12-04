@@ -46,6 +46,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Leviathan Grab Point](https://github.com/NeisesMike/VehicleFramework/wiki/Leviathan-Grab-Point)
 * [Lava Larva Attach Points](https://github.com/NeisesMike/VehicleFramework/wiki/Lava-Larva-Attach-Points)
 * [Shaders](https://github.com/NeisesMike/VehicleFramework/wiki/Shaders)
+* [Name Decals](https://github.com/NeisesMike/VehicleFramework/wiki/Sub-Name-Decals)
 
 ### Submarine-Exclusive Optional Features
 

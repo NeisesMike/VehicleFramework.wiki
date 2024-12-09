@@ -47,6 +47,7 @@ After that, you should be able to start Subnautica to [test your mod](https://gi
 * [Lava Larva Attach Points](https://github.com/NeisesMike/VehicleFramework/wiki/Lava-Larva-Attach-Points)
 * [Shaders](https://github.com/NeisesMike/VehicleFramework/wiki/Shaders)
 * [Name Decals](https://github.com/NeisesMike/VehicleFramework/wiki/Sub-Name-Decals)
+* [Recoloring (Moonpool)](https://github.com/NeisesMike/VehicleFramework/wiki/Recoloring-in-the-Moonpool)
 
 ### Submarine-Exclusive Optional Features
 

@@ -10,3 +10,4 @@
 * [Drill Arm](https://www.nexusmods.com/subnautica/mods/1767)
 * ﻿﻿﻿[Scanner Arm](https://www.nexusmods.com/subnautica/mods/1824)
 * ﻿﻿﻿[Void Depth](https://www.nexusmods.com/subnautica/mods/1900)
+* ﻿﻿﻿[Speed Module](https://www.nexusmods.com/subnautica/mods/1973)

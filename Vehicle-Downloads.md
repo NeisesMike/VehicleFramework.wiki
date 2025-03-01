@@ -11,3 +11,4 @@
 * [SMA-17 Numi Aircraft](https://www.nexusmods.com/subnautica/mods/1808)
 * [Blade Class Submarine](https://www.nexusmods.com/subnautica/mods/1829)
 * [Atlantic Explorer Submersible](https://www.nexusmods.com/subnautica/mods/1893)
+* [The Echelon Military Submersible](https://www.nexusmods.com/subnautica/mods/2153)

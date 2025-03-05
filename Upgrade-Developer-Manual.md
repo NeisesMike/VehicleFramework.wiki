@@ -1,4 +1,4 @@
-Every ModVehicle (as of now) can accept upgrades. But maybe in the future there will be one that can't.
+Vehicle Framework supports adding upgrade modules for ModVehicles as well as the Seamoth, Prawn, and Cyclops!
 
 Upgrades change the functionality of the vehicle somehow. There's wide variety.
 

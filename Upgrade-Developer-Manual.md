@@ -125,6 +125,9 @@ So clearly `param.vehicle` is a critical field. Please note that `param.vehicle`
 ### public virtual void OnRemoved(AddActionParams param)
 This is a method that will be invoked when the upgrade is removed from a vehicle. See the OnAdded section above.
 
+### public virtual void OnCyclops(AddActionParams param)
+This is a method that will be invoked when the upgrade is added to a Cyclops. The Cyclops is very different from other vehicles, so it has this method that is distinct from OnAdded and OnRemoved. OnCyclops is called when the upgrade is added and when it is removed. The only difference is that param.isAdded will be true and false, respectively.
+
 ### public virtual QuickSlotType QuickSlotType => QuickSlotType.Passive;
 This determines what type of upgrade your ModVehicleUpgrade will be. There are several types:
 * Passive: takes action only when added or removed
@@ -144,17 +147,14 @@ Make the fabricator take a bit longer or shorter to finish building the upgrade.
 ### public virtual bool UnlockAtStart => true;
 Override this to false if you want the player to have to unlock your ModVehicleUpgrade during gameplay.
 
-### public virtual TechType UnlockWith => TechType.Workbench;
-Override this to specify with what other unlockable your ModVehicleUpgrade should be unlocked. By default, upgrades that are not unlocked at start will be unlocked when the modification station (workbench) is unlocked.
+### public virtual TechType UnlockWith => TechType.Constructor;
+Override this to specify with what other unlockable your ModVehicleUpgrade should be unlocked. By default, upgrades that are not unlocked at start will be unlocked when the constructor (mobile vehicle bay) is unlocked.
 
 ### public virtual string UnlockedMessage => "New vehicle upgrade acquired";
 If the player unlocks your ModVehicleUpgrade during gameplay, this text will appear in the pop-up window when they do so.
 
 ### public virtual Sprite UnlockedSprite => null;
 If the player unlocks your ModVehicleUpgrade during gameplay, this image will appear in the pop-up window when they do so.
-
-
-
 
 ### public virtual string TabName { get; set; } = string.Empty;
 If you want to create a single tab inside the relevant crafting tree branch, override this to create a unique name for that crafting tab. You'll also need to override TabDisplayName and optionally TabIcon. If you want more control over the crafting tree and where your upgrade will be placed, please see the [Special Craft Tree Handling](#special-craft-tree-handling) section below!
@@ -178,6 +178,9 @@ This method can be used to add ingredients to your `Recipe` but when you don't k
 
 ### public bool HasTechType(TechType tt)
 This method returns whether the input techtype is any techtype associated with your upgrade. So if you input the Seamoth version's techtype, it returns true. If you input the ModVehicle or Prawn techtypes, it also returns true.
+
+### public int GetNumberInstalled(Vehicle vehicle)
+It does as it says. It can be a convenient way to count the number of like modules in a vehicle, which is useful for upgrades that stack.
 
 # Special Craft Tree Handling
 

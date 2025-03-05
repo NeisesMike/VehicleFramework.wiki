@@ -163,11 +163,6 @@ Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, "MVDM", 
 Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, UpgradePathToString(UpgradePath.ModVehicle), "Mod Vehicle Common Modules", MainPatcher.ModVehicleIcon, mvUpgradesPath);
 ```
 
-You'll also need to override this next field:
-
-### public virtual string[] StepsToFabricatorTab => new string[] { "MVUM", TabName };
-If you want to specify a new fabricator path, override this field. Notice "MVUM" is the same as above, and in fact this field references the field above. This is a lot like a typical file path.
-
 # Instance Fields
 
 ### public UpgradeTechTypes TechTypes { get; internal set; }

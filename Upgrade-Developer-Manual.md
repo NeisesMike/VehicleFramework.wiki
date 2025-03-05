@@ -106,11 +106,13 @@ Here is the definition of the AddActionParams struct:
 public struct AddActionParams
 {
     public Vehicle vehicle;
+    public SubRoot cyclops;
     public int slotID;
     public TechType techType;
     public bool isAdded;
 }
 ```
+Either vehicle is null and cyclops is not OR cyclops is null and vehicle is not. But you don't really have to worry about that. See the "OnCyclops" method below, which is the only time you'll need to worry about the cyclops field.
 
 Here is an example of how the SolarChargingModule uses this method:
 ```cs

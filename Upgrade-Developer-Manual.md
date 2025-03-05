@@ -1,4 +1,4 @@
-Vehicle Framework supports adding upgrade modules for ModVehicles as well as the Seamoth, Prawn, and Cyclops!
+Vehicle Framework supports adding upgrade modules for ModVehicles as well as the Seamoth, Prawn, and Cyclops all at once!
 
 Upgrades change the functionality of the vehicle somehow. There's wide variety.
 

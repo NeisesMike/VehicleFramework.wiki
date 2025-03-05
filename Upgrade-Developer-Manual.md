@@ -141,10 +141,6 @@ Ha ha, make the physical upgrade take on a different color scheme 😎
 ### public virtual float CraftingTime => 3f;
 Make the fabricator take a bit longer or shorter to finish building the upgrade.
 
-### public virtual CraftTree.Type FabricatorType => CraftTree.Type.Workbench;
-If you don't want the upgrade to appear at the Modification station (workbench), override this field. `Fabricator` is a reasonable option.
-
-
 ### public virtual bool UnlockAtStart => true;
 Override this to false if you want the player to have to unlock your ModVehicleUpgrade during gameplay.
 
@@ -185,3 +181,57 @@ This method can be used to add ingredients to your `Recipe` but when you don't k
 
 ### public bool HasTechType(TechType tt)
 This method returns whether the input techtype is any techtype associated with your upgrade. So if you input the Seamoth version's techtype, it returns true. If you input the ModVehicle or Prawn techtypes, it also returns true.
+
+# Special Craft Tree Handling
+
+All VF upgrades are now housed in the VF Fabricator. The above ways of doing things are still fine, and if you use them then VF will decide how to place your upgrades in the crafting tree. But if you want special handling or if you want to add your own crafting tabs, read on.
+
+## New ModVehicleUpgrade fields:
+```cs
+public virtual bool IsVehicleSpecific => false;
+public virtual List<CraftingNode> CraftingPath { get; set; } = null;
+```
+
+If you override IsVehicleSpecific to true, then your UpgradeCompat argument will be ignored and your upgrade will only be made for ModVehicles and it will be placed in the "Custom" tab at the base level of the VF Fabricator's crafting tree. That tab is labeled "Vehicle Specific Upgrades."
+
+If you do not override CraftingPath, then upgrade.TabName, upgrade.TabDisplayName, upgrade.TabIcon will be used to create the tab as usual.
+
+If you want to create a system of nested tabs, for example if your vehicle has different groups of upgrades, then you can override CraftingPath. Such an override might look like this:
+
+```cs
+return new List<CraftingNode>
+{
+    new CraftingNode
+    {
+        name = "myinternaltabname",
+        displayName = "My Proud Display Name",
+        icon = VehicleFramework.Assets.SpriteHelper.GetSprite("myTabIcon.png")
+    }
+};
+```
+
+But that would be just like only setting the upgrade.TabName and upgrade.TabDisplayName and upgrade.TabIcon. Another example is this:
+
+
+```cs
+return new List<CraftingNode>
+{
+    new CraftingNode
+    {
+        name = "myinternaltabname",
+        displayName = "My Proud Display Name",
+        icon = VehicleFramework.Assets.SpriteHelper.GetSprite("myTabIcon.png")
+    },
+    new CraftingNode
+    {
+        name = "mysecondinternaltabname",
+        displayName = "My Second Proud Display Name",
+        icon = VehicleFramework.Assets.SpriteHelper.GetSprite("mySecondTabIcon.png")
+    }
+};
+```
+
+And this would create two crafting tabs, one inside the other.
+
+**Please Note**! Every crafting tab must contain only tabs or only crafting nodes. Tabs and crafting nodes may not be mixed! If you try to do so, VF will alert you in the log to this error and prevent your upgrade from being registered.
+

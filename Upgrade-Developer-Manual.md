@@ -153,15 +153,17 @@ If the player unlocks your ModVehicleUpgrade during gameplay, this text will app
 ### public virtual Sprite UnlockedSprite => null;
 If the player unlocks your ModVehicleUpgrade during gameplay, this image will appear in the pop-up window when they do so.
 
-### public virtual string TabName => Admin.Utils.UpgradePathToString(Admin.Utils.UpgradePath.ModVehicle);
-If you want to specify a new fabricator path, override this field. Otherwise, your upgrade will go in the normal VF tabs. If you want to create a new tab, you'll need to do that sometime before Gameplay starts, like this:
 
-```cs
-string[] mvUpgradesPath = { "MVUM" };
-Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, mvUpgradesPath[0], LocalizationManager.GetString(EnglishString.MVModules), MainPatcher.ModVehicleIcon);
-Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, "MVDM", LocalizationManager.GetString(EnglishString.MVDepthModules), MainPatcher.ModVehicleIcon, mvUpgradesPath);
-Nautilus.Handlers.CraftTreeHandler.AddTabNode(CraftTree.Type.Workbench, UpgradePathToString(UpgradePath.ModVehicle), "Mod Vehicle Common Modules", MainPatcher.ModVehicleIcon, mvUpgradesPath);
-```
+
+
+### public virtual string TabName { get; set; } = string.Empty;
+If you want to create a single tab inside the relevant crafting tree branch, override this to create a unique name for that crafting tab. You'll also need to override TabDisplayName and optionally TabIcon. If you want more control over the crafting tree and where your upgrade will be placed, please see the [Special Craft Tree Handling](#special-craft-tree-handling) section below!
+
+### public virtual string TabDisplayName => string.Empty;
+Override this to give a descriptive display name to the tab you've designated by overriding TabName.
+
+### public virtual Atlas.Sprite TabIcon => StaticAssets.UpgradeIcon;
+Override this if you like to provide a special image for the tab you've designated by overriding TabName.
 
 # Instance Fields
 
